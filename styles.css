@@ -1,0 +1,294 @@
+* { root {
+  --primary-color: #b3282d; /* Màu đỏ mận (nút bấm, điểm nhấn) */
+  --bg-light: #f9f5f0; /* Màu be sáng nền trang */
+  --text-dark: #333333; /* Màu chữ tối */
+  --bg-dark: #3a2622; /* Màu nâu đen (footer, khối quote) */
+}
+
+body {
+  background-color: var(--bg-light);
+  color: var(--text-dark);
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+}
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+#header {
+    background-color: #F7F5EE;
+    height: 200px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 40px;
+    border-bottom: 1px solid #94ddff;
+    font-family: arial, sans-serif;
+}
+.logo-container {
+    display: flex;
+    align-items: center;
+    gap: 120px;
+}
+
+.logo-icon {
+    background-color: #101294b0;
+    color: FFFFFF;
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-weight: bold;
+    font-size: 48px;
+}
+.brand-name {
+    color: #02858f;
+    font-weight: bold;
+    font-size: 70px;
+}
+.nav-container {
+    display: flex;
+    align-items: center;
+    gap: 35px;
+}
+.nav-menu {
+    display: flex;
+    list-style: none;
+    gap: 30px;
+}
+
+.nav-menu a {
+    text-decoration: none;
+    color: #6e1c1c;
+    font-size: 20px;
+    font-weight: 500;
+}
+.nav-menu a:hover {
+    color: #8153ff;
+}
+
+.nbtn-booking {
+    background-color: #a74646;
+    color: #FFFFFF;
+    text-decoration: none;
+    padding: 10px 22px;
+    border-radius: 20px;
+    font-weight: bold;
+    font-size: 14px;
+    transition: backgroud 0.2s;
+}
+
+.btn-booking:hover {
+    background-color: #8C181B;
+}
+
+#container {
+    width: 100%;
+    background-color: #e6f7ff;
+}
+
+/* 1. Hero Banner */
+.hero-banner {
+    background-color: #310d0f; /* Màu đỏ đô sậm làm nền (Bạn có thể thay bằng background-image sau này) */
+    height: 450px;
+    display: flex;
+    align-items: center;
+    padding: 0 10%;
+    color: #ffffff;
+}
+
+.hero-content {
+    max-width: 500px;
+}
+
+.hero-content h2 {
+    font-size: 42px;
+    font-family: Arial, sans-serif;
+    margin-bottom: 20px;
+    font-weight: bold;
+}
+
+.hero-content p {
+    font-size: 16px;
+    line-height: 1.6;
+    margin-bottom: 30px;
+    color: #ffffff;
+}
+
+.btn-primary {
+    background-color: #058abed0;
+    color: #daf6ff;
+    text-decoration: none;
+    padding: 12px 28px;
+    font-weight: bold;
+    border-radius: 4px;
+    display: inline-block;
+    transition: 0.3s;
+}
+
+.btn-primary:hover {
+    background-color: #F7F5EE;
+    color: #1210bb;
+}
+
+/* 2. Intro Section */
+.intro-section {
+    padding: 60px 10% 40px 10%;
+    text-align: center;
+}
+
+.section-title span {
+    color: #611113;
+    text-transform: uppercase;
+    font-size: 14px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.section-title h2 {
+    color: #531B1E;
+    font-size: 28px;
+    margin-top: 5px;
+    font-weight: bold;
+}
+
+.title-line {
+    width: 60px;
+    height: 3px;
+    background-color: #B31F24;
+    margin: 15px auto 25px auto;
+}
+
+.section-desc {
+    max-width: 800px;
+    margin: 0 auto;
+    font-size: 16px;
+    color: #555555;
+    line-height: 1.6;
+}
+
+/* 3. Featured Grid */
+.featured-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr); /* Chia đều thành 3 cột */
+    gap: 30px;
+    padding: 0 10% 80px 10%;
+}
+
+.grid-item {
+    background-color: #c6fbfd; /* Nền kem nhẹ */
+    padding: 25px;
+    border-radius: 8px;
+    border: 1px solid #E5E2D9;
+    text-align: center;
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.grid-item:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.05);
+}
+
+/* Khối giả lập ảnh (bạn có thể thay bằng thẻ img sau này) */
+.item-image {
+    height: 180px;
+    margin-bottom: 20px;
+    border-radius: 4px;
+}
+.image-placeholder-1 { background-color: #E5E2D9; }
+.image-placeholder-2 { background-color: #D1CFC7; }
+.image-placeholder-3 { background-color: #C0BEB6; }
+
+.grid-item h3 {
+    color: #531B1E;
+    font-size: 20px;
+    margin-bottom: 12px;
+}
+
+.grid-item p {
+    font-size: 14px;
+    color: #666666;
+    line-height: 1.5;
+    margin-bottom: 15px;
+    height: 60px; /* Cố định chiều cao để các nút thẳng hàng */
+}
+
+.grid-item a {
+    color: #B31F24;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 14px;
+}
+
+.grid-item a:hover {
+    text-decoration: underline;
+}
+
+
+/* --- PHẦN FOOTER (CHÂN TRANG) --- */
+#footer {
+    background-color: #4b0f12f3; /* Đồng bộ tone màu đỏ sậm của thương hiệu */
+    color: #FFFFFF;
+    font-family: Arial, sans-serif;
+}
+
+.footer-content {
+    display: flex;
+    justify-content: space-between;
+    padding: 50px 10% 30px 10%;
+    flex-wrap: wrap;
+    gap: 30px;
+}
+
+.footer-column {
+    flex: 1;
+    min-width: 200px;
+}
+
+.footer-column h4 {
+    font-size: 18px;
+    margin-bottom: 20px;
+    border-bottom: 2px solid #f7c5c7;
+    padding-bottom: 8px;
+    display: inline-block;
+}
+
+.footer-column p {
+    font-size: 14px;
+    line-height: 1.6;
+    color: #c7f2ff;
+}
+
+.footer-column ul {
+    list-style: none;
+}
+
+.footer-column ul li {
+    margin-bottom: 10px;
+}
+
+.footer-column ul li a {
+    color: #5ae6ff;
+    text-decoration: none;
+    font-size: 14px;
+    transition: 0.2s;
+}
+
+.footer-column ul li a:hover {
+    color: #FFFFFF;
+    padding-left: 5px; /* Hiệu ứng đẩy nhẹ khi hover */
+}
+
+.footer-bottom {
+    background-color: #130405; /* Tối hơn một chút ở đáy */
+    text-align: center;
+    padding: 20px 0;
+    font-size: 13px;
+    color: #A8A6A0;
+    border-top: 1px solid rgba(255, 255, 255, 0.05);
+}
+

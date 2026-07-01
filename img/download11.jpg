@@ -1,0 +1,1694 @@
+<!doctype html>
+<html lang="vi" prefix="og: https://ogp.me/ns#">
+
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<link rel="profile" href="https://gmpg.org/xfn/11">
+	<style>
+		/* Header CSS */
+		.medical-store-btn {
+			font-weight: 600 !important;
+			height: 40px !important;
+			width: 158px !important;
+			display: flex ;
+			align-items: center;
+			gap: 8px !important;
+			border: 1px solid #ccc;
+			border-radius: 20px;
+			padding: 6px 12px;
+			background-color: white;
+			color: #002E63;
+			font-size: 14px;
+			border-color: #002E63 !important;
+			cursor: pointer;
+		}
+		
+		.medical-store-btn-desktop {
+	      font-weight: 600 !important;
+          height: 40px !important;
+          width: 150px !important;
+          display: flex;
+          align-items: center;
+          gap: 5px !important;
+          border: 1px solid #ccc;
+          border-radius: 10px;
+          padding: 6px 12px;
+          background-color: white;
+          color: #002E63;
+          font-size: 14px;
+          border-color:  #002E63 !important;
+          cursor: pointer;
+		}
+		.block-medical-desktop{
+		display: flex;
+		gap: 30px;
+		}
+
+		.medical-store-btn .icon {
+			width: 20px;
+			height: 20px;
+		}
+
+		/* apply by cache */
+		/* start */
+		.doctor-text {
+			color: #4ABFA4 !important;
+		}
+
+		.content-footer.full-width {
+			margin-top: 12px;
+		}
+
+
+		.doctor-button {
+			display: block;
+			width: 100%;
+			text-align: center;
+			padding: 12px;
+			background-color: #4ABFA4;
+			color: #fff;
+			border: none;
+			border-radius: 6px;
+			font-weight: bold;
+			text-decoration: none;
+		}
+
+		.doctor-name,
+		.doctor-hospital {
+			font-size: 20px;
+			color: var(--wp--preset--color--docosan-blog-berkeley-blue);
+			line-height: 28.13px;
+		}
+
+
+		.doctor-name {
+			font-weight: 700;
+			margin-top: 5px;
+			color: black;
+		}
+
+		.doctor-hospital {
+			margin-top: 5px;
+		}
+
+		.doctor-button-outline {
+			display: block;
+			width: 100%;
+			padding: 10px 16px;
+			border: 1px solid #002E63;
+			border-radius: 10px;
+			/* Nút bo tròn */
+			background-color: #fff;
+			color: #002E63;
+			text-align: center;
+			text-decoration: none;
+			font-weight: bold;
+			font-size: 15px;
+		}
+
+		a.doctor-button-outline {
+			color: #002E63 !important;
+		}
+
+		.doctor-button-outline:hover {
+			color: #fff;
+		}
+
+		@media screen and (max-width: 1170px) {
+			.sidebar-container {
+				display: none;
+			}
+		}
+
+		.ad-mobile {
+			width: 100%;
+			padding: 15px 15px 0 15px;
+			/* top, right, bottom, left */
+		}
+
+		.ad-banner {
+			height: 130px;
+			border-radius: var(--wp--custom--border-radius--medium);
+			margin: var(--wp--custom--layout--spacing);
+			margin-bottom: 0 !important;
+		}
+
+		@media screen and (max-width: 1170px) {
+			.ad-banner {
+				margin-top: 0;
+				height: 100%;
+			}
+		}
+
+		@media screen and (max-width: 600px) {
+			.ad-banner {
+				margin-right: 0px !important;
+				margin-left: 0px !important;
+			}
+
+			.ad-banner.show_on_tablet,
+			.ad-banner.show_on_mobile {
+				margin-top: 0;
+			}
+		}
+
+		.site-branding__container {
+			display: flex;
+			align-items: center;
+			justify-content: space-between;
+			margin-bottom: 0px !important;
+
+			&>* {
+				width: 100%;
+			}
+		}
+
+		/* wpcf7*/
+
+		/* contact */
+		.form-wrapper {
+			background: #f9f9f9;
+			border: var(--wp--custom--border-width--tiny) solid var(--wp--preset--color--docosan-blog-border);
+			border-radius: var(--wp--custom--border-radius--medium);
+			padding: 12px 17px;
+		}
+
+		@media screen and (max-width: 600px) {
+			.form-wrapper {
+				padding: 10px 0px;
+				background: #f9f9f9;
+				border-radius: var(--wp--custom--border-radius--medium);
+			}
+		}
+
+		.form-wrapper:not(:last-child) {
+			margin-bottom: 20px;
+		}
+
+		.form-wrapper-container {
+			display: flex;
+			align-items: flex-start;
+			gap: 20px 20px 20px;
+			;
+		}
+
+		@media screen and (max-width: 600px) {
+			.form-wrapper-container {
+				gap: 8px;
+			}
+		}
+
+		.form-wrapper {
+			display: flex;
+			flex-direction: column;
+			gap: 16px;
+			padding: 20px 20px 20px;
+			border-radius: 20px;
+			box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+		}
+
+		/* Cơ bản cho mỗi group */
+		.form-group {}
+
+		/* Input & Label */
+		.form-group label {
+			font-weight: 600;
+			color: #444;
+			font-size: 15px;
+			margin-bottom: 8px;
+			margin-left: 8px;
+		}
+
+		.form-group .form-input {
+			padding: 12px 16px;
+			border: 1px solid #ccc;
+			border-radius: 15px;
+			font-size: 16px;
+			color: #333;
+			height: 40px;
+			box-sizing: border-box;
+			width: 100%;
+		}
+
+		/* Nút submit */
+
+		.form-button-group .wpcf7-spinner {
+			height: 20px;
+		}
+
+		.form-button-group .form-submit {
+			background-color: #072D60;
+			color: white;
+			border: none;
+			padding: 10px 24px;
+			border-radius: 15px;
+			font-size: 16px;
+			cursor: pointer;
+			height: 40px;
+			transition: background 0.3s ease;
+			width: 100%;
+		}
+
+		.form-submit:hover {
+			background-color: #072D60;
+			/* Màu nền khi hover */
+		}
+
+		.form-submit:active {
+			background-color: #0b7c3c;
+			/* Màu nền khi nhấn */
+		}
+
+		.required {
+			color: red;
+			margin-left: 4px;
+		}
+
+		/* Container của mỗi trường */
+		.form-group {
+			position: relative;
+			display: flex;
+			flex-direction: column-reverse;
+			/* đảo thứ tự: input -> label -> error */
+		}
+
+		@media screen and (max-width: 600px) {
+			.container {
+				margin: 0px !important;
+			}
+		}
+
+		.site-header .header-main-wrapper {
+			padding-top: 15px !important;
+			padding-bottom: 15px !important;
+		}
+
+		/* button in bottom */
+		@media (max-width: 600px) {
+
+			.mobile-fixed-actions {
+				position: fixed;
+				bottom: 0;
+				left: 0;
+				width: 100%;
+				background: #fff;
+				z-index: 999;
+				display: flex;
+				justify-content: space-around;
+				padding: 12px 10px;
+				border-top: 1px solid #ccc;
+				box-shadow: 0 -2px 4px rgba(0, 0, 0, 0.1);
+				gap: 10px;
+				margin: 0;
+				opacity: 1;
+				visibility: visible;
+				pointer-events: auto;
+				transition: bottom 0.2s ease, opacity 0.2s ease, visibility 0.2s ease;
+			}
+
+			.mobile-fixed-actions.hidden {
+				bottom: -100px;
+				/* float down off-screen */
+				opacity: 0;
+				visibility: hidden;
+				pointer-events: none;
+			}
+
+
+			.btn {
+				height: 48px;
+				flex: 1.1;
+				/* Tăng độ rộng của mỗi nút lên một chút */
+				display: flex;
+				align-items: center;
+				/* Căn giữa theo chiều cao icon */
+				justify-content: center;
+				border-radius: 8px;
+				font-size: 14px;
+				border: none;
+				cursor: pointer;
+				text-align: center;
+				gap: 8px;
+				/* Khoảng cách giữa icon và text */
+				border-radius: 14px;
+				/* Tăng từ 8px lên 12px */
+				font-weight: 600;
+			}
+
+			.btn-icon {
+				width: 22px;
+				height: 22px;
+				margin-bottom: 4px;
+			}
+
+			.btn-outline {
+				background: #fff;
+				border: 1px solid #d10060;
+				color: #d10060;
+			}
+
+			.btn-primary {
+				background: #d10060;
+				color: #fff;
+			}
+		}
+
+		@media (min-width: 600px) {
+			.mobile-fixed-actions {
+				display: none !important;
+			}
+		}
+		/* デフォルトで表示しない */
+		.ad-desktop {
+		  display: none !important;
+		}
+
+		/* 画面幅が768px以上のデスクトップ環境で表示 */
+		@media screen and (min-width: 768px) {
+		  .ad-desktop {
+			display: block !important; /* または flex, inline-block など用途に応じて */
+		  }
+		}
+		iframe.product-widget{
+			height: 280px;
+		}
+
+		/* end */
+	</style>
+		<link rel="preload" href="https://www.docosan.com/blog/wp-content/themes/docoblog_s/assets/webfonts/inter-font/Inter-Regular.ttf"
+		as="font" type="font/ttf" crossorigin>
+	<link rel="preload" href="https://www.docosan.com/blog/wp-content/themes/docoblog_s/assets/webfonts/inter-font/Inter-SemiBold.ttf"
+		as="font" type="font/ttf" crossorigin>
+	<link rel="preload" href="https://www.docosan.com/blog/wp-content/themes/docoblog_s/assets/webfonts/inter-font/Inter-Light-BETA.ttf"
+		as="font" type="font/ttf" crossorigin>
+	<link rel="preload" href="https://www.docosan.com/blog/wp-content/themes/docoblog_s/assets/webfonts/fa-solid-900.woff2" as="font"
+		type="font/ttf" crossorigin>
+			<link rel="preload" id="static-bootstrap-min-preload-css" href="https://www.docosan.com/static/css/bootstrap.min.css"
+			as="style" type="text/css" media="all">
+		<link rel="preload" id="static-my-style-preload-css" href="https://www.docosan.com/static/css/my-style.css" as="style"
+			type="text/css" media="all">
+		<script>var docosan_blog_gtm_timeout = 0</script>
+	
+<!-- Tối ưu hóa công cụ tìm kiếm bởi Rank Math - https://rankmath.com/ -->
+<title>Top 6 bác sĩ dinh dưỡng tư vấn online uy tín | Doctor có sẵn</title>
+<meta name="description" content="Bác sĩ dinh dưỡng tư vấn online là sự lựa chọn là phần lớn đối tượng vì tính tiện lợi cũng như không thể chủ động thời gian để thăm khám trực tiếp."/>
+<meta name="robots" content="follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large"/>
+<link rel="canonical" href="https://www.docosan.com/blog/doi-tac/bac-si-dinh-duong-tu-van-online/" />
+<meta property="og:locale" content="vi_VN" />
+<meta property="og:type" content="article" />
+<meta property="og:title" content="Top 6 bác sĩ dinh dưỡng tư vấn online uy tín | Doctor có sẵn" />
+<meta property="og:description" content="Bác sĩ dinh dưỡng tư vấn online là sự lựa chọn là phần lớn đối tượng vì tính tiện lợi cũng như không thể chủ động thời gian để thăm khám trực tiếp." />
+<meta property="og:url" content="https://www.docosan.com/blog/doi-tac/bac-si-dinh-duong-tu-van-online/" />
+<meta property="og:site_name" content="Docosan Blog Site" />
+<meta property="article:section" content="Bác sĩ &amp; Phòng khám" />
+<meta property="og:updated_time" content="2025-12-22T14:21:20+07:00" />
+<meta property="og:image" content="https://www.docosan.com/blog/wp-content/uploads/2021/12/bac-si-dinh-duong-tu-van-online-1.jpg" />
+<meta property="og:image:secure_url" content="https://www.docosan.com/blog/wp-content/uploads/2021/12/bac-si-dinh-duong-tu-van-online-1.jpg" />
+<meta property="og:image:width" content="800" />
+<meta property="og:image:height" content="533" />
+<meta property="og:image:alt" content="bác sĩ dinh dưỡng tư vấn online" />
+<meta property="og:image:type" content="image/jpeg" />
+<meta property="article:published_time" content="2021-12-27T00:00:00+07:00" />
+<meta property="article:modified_time" content="2025-12-22T14:21:20+07:00" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="Top 6 bác sĩ dinh dưỡng tư vấn online uy tín | Doctor có sẵn" />
+<meta name="twitter:description" content="Bác sĩ dinh dưỡng tư vấn online là sự lựa chọn là phần lớn đối tượng vì tính tiện lợi cũng như không thể chủ động thời gian để thăm khám trực tiếp." />
+<meta name="twitter:image" content="https://www.docosan.com/blog/wp-content/uploads/2021/12/bac-si-dinh-duong-tu-van-online-1.jpg" />
+<meta name="twitter:label1" content="Được viết bởi" />
+<meta name="twitter:data1" content="Tài Nữ Linh Hảo" />
+<meta name="twitter:label2" content="Thời gian để đọc" />
+<meta name="twitter:data2" content="8 phút" />
+<script type="application/ld+json" class="rank-math-schema">{"@context":"https://schema.org","@graph":[{"@type":["Person","Organization"],"@id":"https://www.docosan.com/blog/#person","name":"Docosan Blog Site","logo":{"@type":"ImageObject","@id":"https://www.docosan.com/blog/#logo","url":"https://www.docosan.com/blog/wp-content/uploads/2025/04/Docosan-PNG-04-10-1-scaled.png","contentUrl":"https://www.docosan.com/blog/wp-content/uploads/2025/04/Docosan-PNG-04-10-1-scaled.png","caption":"Docosan Blog Site","inLanguage":"vi"},"image":{"@type":"ImageObject","@id":"https://www.docosan.com/blog/#logo","url":"https://www.docosan.com/blog/wp-content/uploads/2025/04/Docosan-PNG-04-10-1-scaled.png","contentUrl":"https://www.docosan.com/blog/wp-content/uploads/2025/04/Docosan-PNG-04-10-1-scaled.png","caption":"Docosan Blog Site","inLanguage":"vi"}},{"@type":"WebSite","@id":"https://www.docosan.com/blog/#website","url":"https://www.docosan.com/blog","name":"Docosan Blog Site","publisher":{"@id":"https://www.docosan.com/blog/#person"},"inLanguage":"vi"},{"@type":"ImageObject","@id":"https://www.docosan.com/blog/wp-content/uploads/2021/12/bac-si-dinh-duong-tu-van-online-1.jpg","url":"https://www.docosan.com/blog/wp-content/uploads/2021/12/bac-si-dinh-duong-tu-van-online-1.jpg","width":"800","height":"533","inLanguage":"vi"},{"@type":"BreadcrumbList","@id":"https://www.docosan.com/blog/doi-tac/bac-si-dinh-duong-tu-van-online/#breadcrumb","itemListElement":[{"@type":"ListItem","position":"1","item":{"@id":"https://www.docosan.com/blog","name":"Home"}},{"@type":"ListItem","position":"2","item":{"@id":"https://www.docosan.com/blog/doi-tac/","name":"B\u00e1c s\u0129 &amp; Ph\u00f2ng kh\u00e1m"}},{"@type":"ListItem","position":"3","item":{"@id":"https://www.docosan.com/blog/doi-tac/bac-si-dinh-duong-tu-van-online/","name":"Top 6 b\u00e1c s\u0129 dinh d\u01b0\u1ee1ng t\u01b0 v\u1ea5n online uy t\u00edn"}}]},{"@type":"WebPage","@id":"https://www.docosan.com/blog/doi-tac/bac-si-dinh-duong-tu-van-online/#webpage","url":"https://www.docosan.com/blog/doi-tac/bac-si-dinh-duong-tu-van-online/","name":"Top 6 b\u00e1c s\u0129 dinh d\u01b0\u1ee1ng t\u01b0 v\u1ea5n online uy t\u00edn | Doctor c\u00f3 s\u1eb5n","datePublished":"2021-12-27T00:00:00+07:00","dateModified":"2025-12-22T14:21:20+07:00","isPartOf":{"@id":"https://www.docosan.com/blog/#website"},"primaryImageOfPage":{"@id":"https://www.docosan.com/blog/wp-content/uploads/2021/12/bac-si-dinh-duong-tu-van-online-1.jpg"},"inLanguage":"vi","breadcrumb":{"@id":"https://www.docosan.com/blog/doi-tac/bac-si-dinh-duong-tu-van-online/#breadcrumb"}},{"@type":"Person","@id":"https://www.docosan.com/blog/author/hao-tai/","name":"T\u00e0i N\u1eef Linh H\u1ea3o","url":"https://www.docosan.com/blog/author/hao-tai/","image":{"@type":"ImageObject","@id":"https://secure.gravatar.com/avatar/c403aa2b9e77dc769744bf1dc3dc7930c8f2c9501cbf62ad06fe5c41bc231c6e?s=96&amp;d=identicon&amp;r=g","url":"https://secure.gravatar.com/avatar/c403aa2b9e77dc769744bf1dc3dc7930c8f2c9501cbf62ad06fe5c41bc231c6e?s=96&amp;d=identicon&amp;r=g","caption":"T\u00e0i N\u1eef Linh H\u1ea3o","inLanguage":"vi"}},{"@type":"BlogPosting","headline":"Top 6 b\u00e1c s\u0129 dinh d\u01b0\u1ee1ng t\u01b0 v\u1ea5n online uy t\u00edn | Doctor c\u00f3 s\u1eb5n","keywords":"b\u00e1c s\u0129 dinh d\u01b0\u1ee1ng t\u01b0 v\u1ea5n online","datePublished":"2021-12-27T00:00:00+07:00","dateModified":"2025-12-22T14:21:20+07:00","articleSection":"B\u00e1c s\u0129 &amp; Ph\u00f2ng kh\u00e1m, Dinh D\u01b0\u1ee1ng","author":{"@id":"https://www.docosan.com/blog/author/hao-tai/","name":"T\u00e0i N\u1eef Linh H\u1ea3o"},"publisher":{"@id":"https://www.docosan.com/blog/#person"},"description":"B\u00e1c s\u0129 dinh d\u01b0\u1ee1ng t\u01b0 v\u1ea5n online l\u00e0 s\u1ef1 l\u1ef1a ch\u1ecdn l\u00e0 ph\u1ea7n l\u1edbn \u0111\u1ed1i t\u01b0\u1ee3ng v\u00ec t\u00ednh ti\u1ec7n l\u1ee3i c\u0169ng nh\u01b0 kh\u00f4ng th\u1ec3 ch\u1ee7 \u0111\u1ed9ng th\u1eddi gian \u0111\u1ec3 th\u0103m kh\u00e1m tr\u1ef1c ti\u1ebfp.","name":"Top 6 b\u00e1c s\u0129 dinh d\u01b0\u1ee1ng t\u01b0 v\u1ea5n online uy t\u00edn | Doctor c\u00f3 s\u1eb5n","@id":"https://www.docosan.com/blog/doi-tac/bac-si-dinh-duong-tu-van-online/#richSnippet","isPartOf":{"@id":"https://www.docosan.com/blog/doi-tac/bac-si-dinh-duong-tu-van-online/#webpage"},"image":{"@id":"https://www.docosan.com/blog/wp-content/uploads/2021/12/bac-si-dinh-duong-tu-van-online-1.jpg"},"inLanguage":"vi","mainEntityOfPage":{"@id":"https://www.docosan.com/blog/doi-tac/bac-si-dinh-duong-tu-van-online/#webpage"}}]}</script>
+<!-- /Plugin SEO WordPress Rank Math -->
+
+<script type='application/javascript'  id='pys-version-script'>console.log('PixelYourSite Free version 11.2.0.4');</script>
+<link rel='dns-prefetch' href='//www.docosan.com' />
+<link rel='dns-prefetch' href='//cdnjs.cloudflare.com' />
+<link rel='dns-prefetch' href='//www.googletagmanager.com' />
+<link rel="alternate" type="application/rss+xml" title="Dòng thông tin Docosan Blog Site &raquo;" href="https://www.docosan.com/blog/feed/" />
+<link rel="alternate" type="application/rss+xml" title="Docosan Blog Site &raquo; Dòng bình luận" href="https://www.docosan.com/blog/comments/feed/" />
+<link rel="alternate" type="application/rss+xml" title="Docosan Blog Site &raquo; Top 6 bác sĩ dinh dưỡng tư vấn online uy tín Dòng bình luận" href="https://www.docosan.com/blog/doi-tac/bac-si-dinh-duong-tu-van-online/feed/" />
+<link rel="alternate" title="oNhúng (JSON)" type="application/json+oembed" href="https://www.docosan.com/blog/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fwww.docosan.com%2Fblog%2Fdoi-tac%2Fbac-si-dinh-duong-tu-van-online%2F" />
+<link rel="alternate" title="oNhúng (XML)" type="text/xml+oembed" href="https://www.docosan.com/blog/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fwww.docosan.com%2Fblog%2Fdoi-tac%2Fbac-si-dinh-duong-tu-van-online%2F&#038;format=xml" />
+<style id="wp-img-auto-sizes-contain-inline-css">
+img:is([sizes=auto i],[sizes^="auto," i]){contain-intrinsic-size:3000px 1500px}
+/*# sourceURL=wp-img-auto-sizes-contain-inline-css */
+</style>
+<link rel="preload" id="genesis-blocks-style-css-preload-css" href="https://www.docosan.com/blog/wp-content/plugins/genesis-blocks/dist/style-blocks.build.css?ver=1777957100" as="style" type="text/css" media="all"><link rel='stylesheet' id='genesis-blocks-style-css-css' href='https://www.docosan.com/blog/wp-content/plugins/genesis-blocks/dist/style-blocks.build.css?ver=1777957100' media='all' />
+<style id="wp-emoji-styles-inline-css">
+
+	img.wp-smiley, img.emoji {
+		display: inline !important;
+		border: none !important;
+		box-shadow: none !important;
+		height: 1em !important;
+		width: 1em !important;
+		margin: 0 0.07em !important;
+		vertical-align: -0.1em !important;
+		background: none !important;
+		padding: 0 !important;
+	}
+/*# sourceURL=wp-emoji-styles-inline-css */
+</style>
+
+<style id="global-styles-inline-css">
+:root{--wp--preset--aspect-ratio--square: 1;--wp--preset--aspect-ratio--4-3: 4/3;--wp--preset--aspect-ratio--3-4: 3/4;--wp--preset--aspect-ratio--3-2: 3/2;--wp--preset--aspect-ratio--2-3: 2/3;--wp--preset--aspect-ratio--16-9: 16/9;--wp--preset--aspect-ratio--9-16: 9/16;--wp--preset--color--black: #000000;--wp--preset--color--cyan-bluish-gray: #abb8c3;--wp--preset--color--white: #ffffff;--wp--preset--color--pale-pink: #f78da7;--wp--preset--color--vivid-red: #cf2e2e;--wp--preset--color--luminous-vivid-orange: #ff6900;--wp--preset--color--luminous-vivid-amber: #fcb900;--wp--preset--color--light-green-cyan: #7bdcb5;--wp--preset--color--vivid-green-cyan: #00d084;--wp--preset--color--pale-cyan-blue: #8ed1fc;--wp--preset--color--vivid-cyan-blue: #0693e3;--wp--preset--color--vivid-purple: #9b51e0;--wp--preset--color--docosan-body-bg: #F2F2F2;--wp--preset--color--docosan-blog-green: #4AC0A4;--wp--preset--color--docosan-blog-lightened-green: #5b9386;--wp--preset--color--docosan-blog-blue: #70BDE9;--wp--preset--color--docosan-blog-pink: #D62D68;--wp--preset--color--docosan-blog-gold: #FFC455;--wp--preset--color--docosan-blog-berkeley-blue: #072D60;--wp--preset--color--docosan-blog-darkened-dark-blue: #001F48;--wp--preset--color--docosan-blog-border: #D9D9D9;--wp--preset--color--docosan-blog-text-default: #333333;--wp--preset--gradient--vivid-cyan-blue-to-vivid-purple: linear-gradient(135deg,rgb(6,147,227) 0%,rgb(155,81,224) 100%);--wp--preset--gradient--light-green-cyan-to-vivid-green-cyan: linear-gradient(135deg,rgb(122,220,180) 0%,rgb(0,208,130) 100%);--wp--preset--gradient--luminous-vivid-amber-to-luminous-vivid-orange: linear-gradient(135deg,rgb(252,185,0) 0%,rgb(255,105,0) 100%);--wp--preset--gradient--luminous-vivid-orange-to-vivid-red: linear-gradient(135deg,rgb(255,105,0) 0%,rgb(207,46,46) 100%);--wp--preset--gradient--very-light-gray-to-cyan-bluish-gray: linear-gradient(135deg,rgb(238,238,238) 0%,rgb(169,184,195) 100%);--wp--preset--gradient--cool-to-warm-spectrum: linear-gradient(135deg,rgb(74,234,220) 0%,rgb(151,120,209) 20%,rgb(207,42,186) 40%,rgb(238,44,130) 60%,rgb(251,105,98) 80%,rgb(254,248,76) 100%);--wp--preset--gradient--blush-light-purple: linear-gradient(135deg,rgb(255,206,236) 0%,rgb(152,150,240) 100%);--wp--preset--gradient--blush-bordeaux: linear-gradient(135deg,rgb(254,205,165) 0%,rgb(254,45,45) 50%,rgb(107,0,62) 100%);--wp--preset--gradient--luminous-dusk: linear-gradient(135deg,rgb(255,203,112) 0%,rgb(199,81,192) 50%,rgb(65,88,208) 100%);--wp--preset--gradient--pale-ocean: linear-gradient(135deg,rgb(255,245,203) 0%,rgb(182,227,212) 50%,rgb(51,167,181) 100%);--wp--preset--gradient--electric-grass: linear-gradient(135deg,rgb(202,248,128) 0%,rgb(113,206,126) 100%);--wp--preset--gradient--midnight: linear-gradient(135deg,rgb(2,3,129) 0%,rgb(40,116,252) 100%);--wp--preset--font-size--small: 0.9375rem;--wp--preset--font-size--medium: 1.0625rem;--wp--preset--font-size--large: 1.375rem;--wp--preset--font-size--x-large: clamp(1.5rem, 2.8vw, 1.625rem);--wp--preset--font-size--gargantuan: clamp(2.625rem, 5.4vw, 3.375rem);--wp--preset--font-size--colossal: clamp(2.5rem, 4.8vw, 3rem);--wp--preset--font-size--gigantic: clamp(2.125rem, 4.4vw, 2.75rem);--wp--preset--font-size--jumbo: clamp(2rem, 4vw, 2.5rem);--wp--preset--font-size--huge: clamp(1.875rem, 3.6vw, 2.25rem);--wp--preset--font-size--big: clamp(1.75rem, 3.2vw, 2rem);--wp--preset--font-size--tiny: 0.8125rem;--wp--preset--font-size--min: 0.75rem;--wp--preset--font-family--system-sans-serif: -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Oxygen-Sans,Ubuntu,Cantarell,"Helvetica Neue",sans-serif;--wp--preset--font-family--system-serif: -apple-system-ui-serif, ui-serif, Noto Serif, Iowan Old Style, Apple Garamond, Baskerville, Times New Roman, Droid Serif, Times, Source Serif Pro, serif, Apple Color Emoji, Segoe UI Emoji, Segoe UI Symbol;--wp--preset--font-family--inter: "Inter", sans-serif;--wp--preset--spacing--20: 0.44rem;--wp--preset--spacing--30: 0.67rem;--wp--preset--spacing--40: 1rem;--wp--preset--spacing--50: 1.5rem;--wp--preset--spacing--60: 2.25rem;--wp--preset--spacing--70: 3.38rem;--wp--preset--spacing--80: 5.06rem;--wp--preset--shadow--natural: 6px 6px 9px rgba(0, 0, 0, 0.2);--wp--preset--shadow--deep: 12px 12px 50px rgba(0, 0, 0, 0.4);--wp--preset--shadow--sharp: 6px 6px 0px rgba(0, 0, 0, 0.2);--wp--preset--shadow--outlined: 6px 6px 0px -3px rgb(255, 255, 255), 6px 6px rgb(0, 0, 0);--wp--preset--shadow--crisp: 6px 6px 0px rgb(0, 0, 0);--wp--custom--border-radius--tiny: 4px;--wp--custom--border-radius--small: 8px;--wp--custom--border-radius--medium: 10px;--wp--custom--border-radius--large: 50%;--wp--custom--border-width--tiny: 1px;--wp--custom--border-width--small: 2px;--wp--custom--border-width--medium: 3px;--wp--custom--border-width--large: 4px;--wp--custom--box-shadow--1: 0px 4px 4px 0px #00000026;--wp--custom--box-shadow--2: rgba(0, 0, 0, 0.5) 0px 0px 10px 0px;--wp--custom--color--link: var(--wp--preset--color--docosan-blog-lightened-green);--wp--custom--layout--content: 736px;--wp--custom--layout--wide: 1200px;--wp--custom--layout--sidebar: 336px;--wp--custom--layout--page: var(--wp--custom--layout--content);--wp--custom--layout--padding: 16px;--wp--custom--layout--content-padding: 32px;--wp--custom--layout--spacing: 24px 0;--wp--custom--layout--block-gap: 24px;--wp--custom--layout--block-gap-large: 60px;--wp--custom--letter-spacing--none: normal;--wp--custom--letter-spacing--tight: .03em;--wp--custom--letter-spacing--loose: .05em;--wp--custom--letter-spacing--looser: .1em;--wp--custom--line-height--tiny: 1.15;--wp--custom--line-height--small: 1.2;--wp--custom--line-height--medium: 1.4;--wp--custom--line-height--normal: 1.75;--wp--custom--typography--heading--font-family: var(--wp--preset--font-family--inter);--wp--custom--typography--heading--letter-spacing: var(--wp--custom--letter-spacing--tight);--wp--custom--typography--heading--text-transform: none;--wp--custom--typography--interface--font-family: var(--wp--preset--font-family--inter);--wp--custom--typography--interface--letter-spacing: var(--wp--custom--letter-spacing--loose);}:root { --wp--style--global--content-size: var(--wp--custom--layout--content);--wp--style--global--wide-size: var(--wp--custom--layout--wide); }:where(body) { margin: 0; }.wp-site-blocks > .alignleft { float: left; margin-right: 2em; }.wp-site-blocks > .alignright { float: right; margin-left: 2em; }.wp-site-blocks > .aligncenter { justify-content: center; margin-left: auto; margin-right: auto; }:where(.wp-site-blocks) > * { margin-block-start: var(--wp--custom--layout--padding); margin-block-end: 0; }:where(.wp-site-blocks) > :first-child { margin-block-start: 0; }:where(.wp-site-blocks) > :last-child { margin-block-end: 0; }:root { --wp--style--block-gap: var(--wp--custom--layout--padding); }:root :where(.is-layout-flow) > :first-child{margin-block-start: 0;}:root :where(.is-layout-flow) > :last-child{margin-block-end: 0;}:root :where(.is-layout-flow) > *{margin-block-start: var(--wp--custom--layout--padding);margin-block-end: 0;}:root :where(.is-layout-constrained) > :first-child{margin-block-start: 0;}:root :where(.is-layout-constrained) > :last-child{margin-block-end: 0;}:root :where(.is-layout-constrained) > *{margin-block-start: var(--wp--custom--layout--padding);margin-block-end: 0;}:root :where(.is-layout-flex){gap: var(--wp--custom--layout--padding);}:root :where(.is-layout-grid){gap: var(--wp--custom--layout--padding);}.is-layout-flow > .alignleft{float: left;margin-inline-start: 0;margin-inline-end: 2em;}.is-layout-flow > .alignright{float: right;margin-inline-start: 2em;margin-inline-end: 0;}.is-layout-flow > .aligncenter{margin-left: auto !important;margin-right: auto !important;}.is-layout-constrained > .alignleft{float: left;margin-inline-start: 0;margin-inline-end: 2em;}.is-layout-constrained > .alignright{float: right;margin-inline-start: 2em;margin-inline-end: 0;}.is-layout-constrained > .aligncenter{margin-left: auto !important;margin-right: auto !important;}.is-layout-constrained > :where(:not(.alignleft):not(.alignright):not(.alignfull)){max-width: var(--wp--style--global--content-size);margin-left: auto !important;margin-right: auto !important;}.is-layout-constrained > .alignwide{max-width: var(--wp--style--global--wide-size);}body .is-layout-flex{display: flex;}.is-layout-flex{flex-wrap: wrap;align-items: center;}.is-layout-flex > :is(*, div){margin: 0;}body .is-layout-grid{display: grid;}.is-layout-grid > :is(*, div){margin: 0;}body{background-color: var(--wp--preset--color--background);color: var(--wp--preset--color--docosan-blog-text-default);font-family: var(--wp--preset--font-family--inter);line-height: var(--wp--custom--line-height--tiny);padding-top: 0px;padding-right: 0px;padding-bottom: 0px;padding-left: 0px;}a:where(:not(.wp-element-button)){color: var(--wp--custom--color--link);text-decoration: none;}h1, h2, h3, h4, h5, h6{font-family: var(--wp--preset--font-family--inter);font-weight: 700;letter-spacing: var(--wp--custom--typography--heading--letter-spacing);line-height: var(--wp--custom--line-height--small);text-transform: var(--wp--custom--typography--heading--text-transform);}h1{font-size: var(--wp--preset--font-size--gigantic);line-height: var(--wp--custom--line-height--tiny);}h2{font-size: var(--wp--preset--font-size--big);}h3{font-size: var(--wp--preset--font-size--large);}h4{font-size: var(--wp--preset--font-size--small);}h5{font-size: var(--wp--preset--font-size--small);}h6{font-size: var(--wp--preset--font-size--small);}:root :where(.wp-element-button, .wp-block-button__link){background-color: var(--wp--preset--color--foreground);border-radius: 0;border-color: var(--wp--preset-color--foreground);border-width: 1px;color: var(--wp--preset--color--background);font-family: var(--wp--custom--typography--interface--font-family);font-size: var(--wp--preset--font-size--small);font-style: inherit;font-weight: 700;letter-spacing: var(--wp--custom--typography--interface--letter-spacing);line-height: var(--wp--custom--line-height--medium);padding: 11px 16px;text-decoration: none;text-transform: var(--wp--custom--typography--interface--text-transform);}.has-black-color{color: var(--wp--preset--color--black) !important;}.has-cyan-bluish-gray-color{color: var(--wp--preset--color--cyan-bluish-gray) !important;}.has-white-color{color: var(--wp--preset--color--white) !important;}.has-pale-pink-color{color: var(--wp--preset--color--pale-pink) !important;}.has-vivid-red-color{color: var(--wp--preset--color--vivid-red) !important;}.has-luminous-vivid-orange-color{color: var(--wp--preset--color--luminous-vivid-orange) !important;}.has-luminous-vivid-amber-color{color: var(--wp--preset--color--luminous-vivid-amber) !important;}.has-light-green-cyan-color{color: var(--wp--preset--color--light-green-cyan) !important;}.has-vivid-green-cyan-color{color: var(--wp--preset--color--vivid-green-cyan) !important;}.has-pale-cyan-blue-color{color: var(--wp--preset--color--pale-cyan-blue) !important;}.has-vivid-cyan-blue-color{color: var(--wp--preset--color--vivid-cyan-blue) !important;}.has-vivid-purple-color{color: var(--wp--preset--color--vivid-purple) !important;}.has-docosan-body-bg-color{color: var(--wp--preset--color--docosan-body-bg) !important;}.has-docosan-blog-green-color{color: var(--wp--preset--color--docosan-blog-green) !important;}.has-docosan-blog-lightened-green-color{color: var(--wp--preset--color--docosan-blog-lightened-green) !important;}.has-docosan-blog-blue-color{color: var(--wp--preset--color--docosan-blog-blue) !important;}.has-docosan-blog-pink-color{color: var(--wp--preset--color--docosan-blog-pink) !important;}.has-docosan-blog-gold-color{color: var(--wp--preset--color--docosan-blog-gold) !important;}.has-docosan-blog-berkeley-blue-color{color: var(--wp--preset--color--docosan-blog-berkeley-blue) !important;}.has-docosan-blog-darkened-dark-blue-color{color: var(--wp--preset--color--docosan-blog-darkened-dark-blue) !important;}.has-docosan-blog-border-color{color: var(--wp--preset--color--docosan-blog-border) !important;}.has-docosan-blog-text-default-color{color: var(--wp--preset--color--docosan-blog-text-default) !important;}.has-black-background-color{background-color: var(--wp--preset--color--black) !important;}.has-cyan-bluish-gray-background-color{background-color: var(--wp--preset--color--cyan-bluish-gray) !important;}.has-white-background-color{background-color: var(--wp--preset--color--white) !important;}.has-pale-pink-background-color{background-color: var(--wp--preset--color--pale-pink) !important;}.has-vivid-red-background-color{background-color: var(--wp--preset--color--vivid-red) !important;}.has-luminous-vivid-orange-background-color{background-color: var(--wp--preset--color--luminous-vivid-orange) !important;}.has-luminous-vivid-amber-background-color{background-color: var(--wp--preset--color--luminous-vivid-amber) !important;}.has-light-green-cyan-background-color{background-color: var(--wp--preset--color--light-green-cyan) !important;}.has-vivid-green-cyan-background-color{background-color: var(--wp--preset--color--vivid-green-cyan) !important;}.has-pale-cyan-blue-background-color{background-color: var(--wp--preset--color--pale-cyan-blue) !important;}.has-vivid-cyan-blue-background-color{background-color: var(--wp--preset--color--vivid-cyan-blue) !important;}.has-vivid-purple-background-color{background-color: var(--wp--preset--color--vivid-purple) !important;}.has-docosan-body-bg-background-color{background-color: var(--wp--preset--color--docosan-body-bg) !important;}.has-docosan-blog-green-background-color{background-color: var(--wp--preset--color--docosan-blog-green) !important;}.has-docosan-blog-lightened-green-background-color{background-color: var(--wp--preset--color--docosan-blog-lightened-green) !important;}.has-docosan-blog-blue-background-color{background-color: var(--wp--preset--color--docosan-blog-blue) !important;}.has-docosan-blog-pink-background-color{background-color: var(--wp--preset--color--docosan-blog-pink) !important;}.has-docosan-blog-gold-background-color{background-color: var(--wp--preset--color--docosan-blog-gold) !important;}.has-docosan-blog-berkeley-blue-background-color{background-color: var(--wp--preset--color--docosan-blog-berkeley-blue) !important;}.has-docosan-blog-darkened-dark-blue-background-color{background-color: var(--wp--preset--color--docosan-blog-darkened-dark-blue) !important;}.has-docosan-blog-border-background-color{background-color: var(--wp--preset--color--docosan-blog-border) !important;}.has-docosan-blog-text-default-background-color{background-color: var(--wp--preset--color--docosan-blog-text-default) !important;}.has-black-border-color{border-color: var(--wp--preset--color--black) !important;}.has-cyan-bluish-gray-border-color{border-color: var(--wp--preset--color--cyan-bluish-gray) !important;}.has-white-border-color{border-color: var(--wp--preset--color--white) !important;}.has-pale-pink-border-color{border-color: var(--wp--preset--color--pale-pink) !important;}.has-vivid-red-border-color{border-color: var(--wp--preset--color--vivid-red) !important;}.has-luminous-vivid-orange-border-color{border-color: var(--wp--preset--color--luminous-vivid-orange) !important;}.has-luminous-vivid-amber-border-color{border-color: var(--wp--preset--color--luminous-vivid-amber) !important;}.has-light-green-cyan-border-color{border-color: var(--wp--preset--color--light-green-cyan) !important;}.has-vivid-green-cyan-border-color{border-color: var(--wp--preset--color--vivid-green-cyan) !important;}.has-pale-cyan-blue-border-color{border-color: var(--wp--preset--color--pale-cyan-blue) !important;}.has-vivid-cyan-blue-border-color{border-color: var(--wp--preset--color--vivid-cyan-blue) !important;}.has-vivid-purple-border-color{border-color: var(--wp--preset--color--vivid-purple) !important;}.has-docosan-body-bg-border-color{border-color: var(--wp--preset--color--docosan-body-bg) !important;}.has-docosan-blog-green-border-color{border-color: var(--wp--preset--color--docosan-blog-green) !important;}.has-docosan-blog-lightened-green-border-color{border-color: var(--wp--preset--color--docosan-blog-lightened-green) !important;}.has-docosan-blog-blue-border-color{border-color: var(--wp--preset--color--docosan-blog-blue) !important;}.has-docosan-blog-pink-border-color{border-color: var(--wp--preset--color--docosan-blog-pink) !important;}.has-docosan-blog-gold-border-color{border-color: var(--wp--preset--color--docosan-blog-gold) !important;}.has-docosan-blog-berkeley-blue-border-color{border-color: var(--wp--preset--color--docosan-blog-berkeley-blue) !important;}.has-docosan-blog-darkened-dark-blue-border-color{border-color: var(--wp--preset--color--docosan-blog-darkened-dark-blue) !important;}.has-docosan-blog-border-border-color{border-color: var(--wp--preset--color--docosan-blog-border) !important;}.has-docosan-blog-text-default-border-color{border-color: var(--wp--preset--color--docosan-blog-text-default) !important;}.has-vivid-cyan-blue-to-vivid-purple-gradient-background{background: var(--wp--preset--gradient--vivid-cyan-blue-to-vivid-purple) !important;}.has-light-green-cyan-to-vivid-green-cyan-gradient-background{background: var(--wp--preset--gradient--light-green-cyan-to-vivid-green-cyan) !important;}.has-luminous-vivid-amber-to-luminous-vivid-orange-gradient-background{background: var(--wp--preset--gradient--luminous-vivid-amber-to-luminous-vivid-orange) !important;}.has-luminous-vivid-orange-to-vivid-red-gradient-background{background: var(--wp--preset--gradient--luminous-vivid-orange-to-vivid-red) !important;}.has-very-light-gray-to-cyan-bluish-gray-gradient-background{background: var(--wp--preset--gradient--very-light-gray-to-cyan-bluish-gray) !important;}.has-cool-to-warm-spectrum-gradient-background{background: var(--wp--preset--gradient--cool-to-warm-spectrum) !important;}.has-blush-light-purple-gradient-background{background: var(--wp--preset--gradient--blush-light-purple) !important;}.has-blush-bordeaux-gradient-background{background: var(--wp--preset--gradient--blush-bordeaux) !important;}.has-luminous-dusk-gradient-background{background: var(--wp--preset--gradient--luminous-dusk) !important;}.has-pale-ocean-gradient-background{background: var(--wp--preset--gradient--pale-ocean) !important;}.has-electric-grass-gradient-background{background: var(--wp--preset--gradient--electric-grass) !important;}.has-midnight-gradient-background{background: var(--wp--preset--gradient--midnight) !important;}.has-small-font-size{font-size: var(--wp--preset--font-size--small) !important;}.has-medium-font-size{font-size: var(--wp--preset--font-size--medium) !important;}.has-large-font-size{font-size: var(--wp--preset--font-size--large) !important;}.has-x-large-font-size{font-size: var(--wp--preset--font-size--x-large) !important;}.has-gargantuan-font-size{font-size: var(--wp--preset--font-size--gargantuan) !important;}.has-colossal-font-size{font-size: var(--wp--preset--font-size--colossal) !important;}.has-gigantic-font-size{font-size: var(--wp--preset--font-size--gigantic) !important;}.has-jumbo-font-size{font-size: var(--wp--preset--font-size--jumbo) !important;}.has-huge-font-size{font-size: var(--wp--preset--font-size--huge) !important;}.has-big-font-size{font-size: var(--wp--preset--font-size--big) !important;}.has-tiny-font-size{font-size: var(--wp--preset--font-size--tiny) !important;}.has-min-font-size{font-size: var(--wp--preset--font-size--min) !important;}.has-system-sans-serif-font-family{font-family: var(--wp--preset--font-family--system-sans-serif) !important;}.has-system-serif-font-family{font-family: var(--wp--preset--font-family--system-serif) !important;}.has-inter-font-family{font-family: var(--wp--preset--font-family--inter) !important;}
+/*# sourceURL=global-styles-inline-css */
+</style>
+
+<link rel="preload" id="contact-form-7-preload-css" href="https://www.docosan.com/blog/wp-content/plugins/contact-form-7/includes/css/styles.css?ver=6.1.5" as="style" type="text/css" media="all"><link rel='stylesheet' id='contact-form-7-css' href='https://www.docosan.com/blog/wp-content/plugins/contact-form-7/includes/css/styles.css?ver=6.1.5' media='all' />
+<link rel='stylesheet' id='wpa-css-css' href='https://www.docosan.com/blog/wp-content/plugins/honeypot/includes/css/wpa.css?ver=2.3.04' media='all' />
+<link rel="preload" id="toc-screen-preload-css" href="https://www.docosan.com/blog/wp-content/plugins/table-of-contents-plus/screen.min.css?ver=2411.1" as="style" type="text/css" media="all"><link rel='stylesheet' id='toc-screen-css' href='https://www.docosan.com/blog/wp-content/plugins/table-of-contents-plus/screen.min.css?ver=2411.1' media='all' />
+<style id="toc-screen-inline-css">
+div#toc_container {width: 100%;}
+/*# sourceURL=toc-screen-inline-css */
+</style>
+<link rel='stylesheet' id='cmoz-style-css' href='https://www.docosan.com/blog/wp-content/plugins/contact-me-on-zalo/assets/css/style-2.css?ver=1.0.4' media='all' />
+<link rel='stylesheet' id='docosan-blog-style-css' href='https://www.docosan.com/blog/wp-content/themes/docoblog_s/style.css?ver=1.0.0' media='all' />
+<link rel="preload" id="docosan-blog-fontawesome-style-all-preload-css" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css?ver=1.0.0" as="style" type="text/css" media="all"><link rel='stylesheet' id='docosan-blog-fontawesome-style-all-css' href='https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css?ver=1.0.0' media='all' />
+<script id="jquery-core-js-extra">
+var pysFacebookRest = {"restApiUrl":"https://www.docosan.com/blog/wp-json/pys-facebook/v1/event","debug":""};
+//# sourceURL=jquery-core-js-extra
+</script>
+<script id="jquery-core-js" src="https://www.docosan.com/blog/wp-includes/js/jquery/jquery.min.js?ver=3.7.1"></script>
+<script id="docosan-blog-owl-carousel-script-js" defer="true" src="https://www.docosan.com/blog/wp-content/themes/docoblog_s/assets/js/owl.carousel.min.js?ver=1.0.0"></script>
+<link rel="https://api.w.org/" href="https://www.docosan.com/blog/wp-json/" /><link rel="alternate" title="JSON" type="application/json" href="https://www.docosan.com/blog/wp-json/wp/v2/posts/104345" /><link rel="EditURI" type="application/rsd+xml" title="RSD" href="https://www.docosan.com/blog/xmlrpc.php?rsd" />
+<meta name="generator" content="WordPress 7.0" />
+<link rel='shortlink' href='https://www.docosan.com/blog/?p=104345' />
+<meta name="generator" content="Site Kit by Google 1.178.0" /><link rel="pingback" href="https://www.docosan.com/blog/xmlrpc.php"><meta name="google-site-verification" content="m9y7vIWVHkcB4DN8cM1vpiWE5HQYljcAc0dLqVQHpzU">
+<!-- Đoạn mã Google Tag Manager được thêm bởi Site Kit -->
+<script>
+			( function( w, d, s, l, i ) {
+				w[l] = w[l] || [];
+				w[l].push( {'gtm.start': new Date().getTime(), event: 'gtm.js'} );
+				var f = d.getElementsByTagName( s )[0],
+					j = d.createElement( s ), dl = l != 'dataLayer' ? '&l=' + l : '';
+				j.async = true;
+				j.src = 'https://www.googletagmanager.com/gtm.js?id=' + i + dl;
+				f.parentNode.insertBefore( j, f );
+			} )( window, document, 'script', 'dataLayer', 'GTM-TMTNWPQ' );
+			
+</script>
+
+<!-- Kết thúc đoạn mã Google Tag Manager được thêm bởi Site Kit -->
+<link rel="icon" href="https://www.docosan.com/blog/wp-content/uploads/2026/05/cropped-apple-touch-icon-32x32.png" sizes="32x32" />
+<link rel="icon" href="https://www.docosan.com/blog/wp-content/uploads/2026/05/cropped-apple-touch-icon-192x192.png" sizes="192x192" />
+<link rel="apple-touch-icon" href="https://www.docosan.com/blog/wp-content/uploads/2026/05/cropped-apple-touch-icon-180x180.png" />
+<meta name="msapplication-TileImage" content="https://www.docosan.com/blog/wp-content/uploads/2026/05/cropped-apple-touch-icon-270x270.png" />
+<style id="wp-custom-css">
+/* 1. Header Context: Set the anchor point for the mega menu */
+header {
+  position: relative !important;
+}
+
+/* 2. Parent Menu Item: Reset position so the menu can span the full viewport width */
+.menu-item.has-mega-menu {
+  position: static !important;
+}
+
+/* 3. Mega Menu Container: Placement and Transitions */
+.mega-menu-container {
+  display: block !important;
+  position: absolute !important;
+  top: 81px !important; /* Positions exactly below the 81px tall header */
+  left: 0 !important;
+  width: 100vw !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  
+  /* Initial Hidden State */
+  opacity: 0 !important;
+  visibility: hidden !important;
+  pointer-events: none !important;
+  
+  /* Smooth Fade Transition */
+  transition: opacity 0.3s ease, visibility 0.3s ease !important;
+  z-index: 9999 !important;
+}
+
+/* 4. The Hover Bridge: Prevents the menu from closing when moving the mouse from the link down to the menu */
+.mega-menu-container::before {
+  content: "";
+  position: absolute;
+  display: block;
+  top: -35px; /* Reaches up from the menu to cover the gap up to the nav links */
+  left: 0;
+  right: 0;
+  height: 40px;
+  background: transparent;
+  pointer-events: auto;
+}
+
+/* 5. Combined Hover Logic: Shows the menu if you are hovering the nav link OR the dropdown itself */
+.menu-item.has-mega-menu:hover .mega-menu-container,
+.mega-menu-container:hover {
+  opacity: 1 !important;
+  visibility: visible !important;
+  pointer-events: auto !important;
+}
+
+div#home-menu {
+    display: none;
+}
+
+.zalo-container{
+bottom: 160px;
+}
+
+.zalo-container.right{
+right:1.8rem;
+}
+
+.zalo-chat-widget{
+	margin-right:-25px;
+	margin-bottom:40px;	
+}
+.main-contact{
+	display:none
+}
+
+.btt-container .back-to-top {
+    bottom: 10px;
+    right: 25px;
+    position: absolute;
+}
+.site-footer .logo-container img {
+    margin-left: 0px;
+
+}
+.site-footer .logo-container img {
+    width: 100%;
+}
+
+.call-now-button.cnb-bottom-right {
+    bottom: 80px !important;
+    right: 20px !important;
+    transform-origin: right bottom;
+}
+@media (max-width: 720px) {
+
+
+	.call-now-button.cnb-bottom-right {
+    bottom: 80px !important;
+    right: 8px !important;
+    transform-origin: right bottom;
+}
+}
+
+/* what app button animation */
+@keyframes zoomIn_zalo { 0% { opacity: 0; transform: scale3d(0.3, 0.3, 0.3); } 50% { opacity: 1; } }
+@keyframes pulse_zalo { 0% { transform: scale3d(1, 1, 1); } 50% { transform: scale3d(1.05, 1.05, 1.05); } 100% { transform: scale3d(1, 1, 1); } }
+.cnb-single.cnb-fixed.cnb-bottom-right { z-index: 999; overflow: visible !important; }
+.cnb-single.cnb-fixed.cnb-bottom-right::before, .cnb-single.cnb-fixed.cnb-bottom-right::after {
+    content: ""; position: absolute; top: 50%; left: 50%; width: 72px; height: 72px; margin-top: -36px; margin-left: -36px; border-radius: 100%; z-index: -1; pointer-events: none; display: block !important;
+}
+.cnb-single.cnb-fixed.cnb-bottom-right::before { background-color: rgba(0, 153, 0, 0.4); animation: pulse_zalo 2s infinite ease-in-out; }
+.cnb-single.cnb-fixed.cnb-bottom-right::after { border: 2px solid rgb(0, 153, 0); animation: zoomIn_zalo 2s infinite ease-in-out; }
+/* Table border - all posts */
+.entry-content table {
+  border-collapse: collapse;
+  width: 100%;
+}
+
+.entry-content table td,
+.entry-content table th {
+  border: 1px solid #ddd !important;
+  padding: 8px 12px;
+}
+
+.entry-content table tr:first-child td,
+.entry-content table tr:first-child th {
+  background-color: #f5f5f5;
+  font-weight: bold;
+}
+</style>
+	<script>(function (w, d, s, l, i) {
+			w[l] = w[l] || []; w[l].push({
+				'gtm.start':
+					new Date().getTime(), event: 'gtm.js'
+			}); var f = d.getElementsByTagName(s)[0],
+				j = d.createElement(s), dl = l != 'dataLayer' ? '&l=' + l : ''; j.async = true; j.src =
+					'https://www.googletagmanager.com/gtm.js?id=' + i + dl; f.parentNode.insertBefore(j, f);
+		})(window, document, 'script', 'dataLayer', 'GTM-5BJDSJ3K');</script>
+	<style id="wp-block-heading-inline-css">
+h1:where(.wp-block-heading).has-background,h2:where(.wp-block-heading).has-background,h3:where(.wp-block-heading).has-background,h4:where(.wp-block-heading).has-background,h5:where(.wp-block-heading).has-background,h6:where(.wp-block-heading).has-background{padding:1.25em 2.375em}h1.has-text-align-left[style*=writing-mode]:where([style*=vertical-lr]),h1.has-text-align-right[style*=writing-mode]:where([style*=vertical-rl]),h2.has-text-align-left[style*=writing-mode]:where([style*=vertical-lr]),h2.has-text-align-right[style*=writing-mode]:where([style*=vertical-rl]),h3.has-text-align-left[style*=writing-mode]:where([style*=vertical-lr]),h3.has-text-align-right[style*=writing-mode]:where([style*=vertical-rl]),h4.has-text-align-left[style*=writing-mode]:where([style*=vertical-lr]),h4.has-text-align-right[style*=writing-mode]:where([style*=vertical-rl]),h5.has-text-align-left[style*=writing-mode]:where([style*=vertical-lr]),h5.has-text-align-right[style*=writing-mode]:where([style*=vertical-rl]),h6.has-text-align-left[style*=writing-mode]:where([style*=vertical-lr]),h6.has-text-align-right[style*=writing-mode]:where([style*=vertical-rl]){rotate:180deg}
+/*# sourceURL=https://www.docosan.com/blog/wp-includes/blocks/heading/style.min.css */
+</style>
+<style id="wp-block-image-inline-css">
+.wp-block-image>a,.wp-block-image>figure>a{display:inline-block}.wp-block-image img{box-sizing:border-box;height:auto;max-width:100%;vertical-align:bottom}@media not (prefers-reduced-motion){.wp-block-image img.hide{visibility:hidden}.wp-block-image img.show{animation:show-content-image .4s}}.wp-block-image[style*=border-radius] img,.wp-block-image[style*=border-radius]>a{border-radius:inherit}.wp-block-image.has-custom-border img{box-sizing:border-box}.wp-block-image.aligncenter{text-align:center}.wp-block-image.alignfull>a,.wp-block-image.alignwide>a{width:100%}.wp-block-image.alignfull img,.wp-block-image.alignwide img{height:auto;width:100%}.wp-block-image .aligncenter,.wp-block-image .alignleft,.wp-block-image .alignright,.wp-block-image.aligncenter,.wp-block-image.alignleft,.wp-block-image.alignright{display:table}.wp-block-image .aligncenter>figcaption,.wp-block-image .alignleft>figcaption,.wp-block-image .alignright>figcaption,.wp-block-image.aligncenter>figcaption,.wp-block-image.alignleft>figcaption,.wp-block-image.alignright>figcaption{caption-side:bottom;display:table-caption}.wp-block-image .alignleft{float:left;margin:.5em 1em .5em 0}.wp-block-image .alignright{float:right;margin:.5em 0 .5em 1em}.wp-block-image .aligncenter{margin-left:auto;margin-right:auto}.wp-block-image :where(figcaption){margin-bottom:1em;margin-top:.5em}.wp-block-image.is-style-circle-mask img{border-radius:9999px}@supports ((-webkit-mask-image:none) or (mask-image:none)) or (-webkit-mask-image:none){.wp-block-image.is-style-circle-mask img{border-radius:0;-webkit-mask-image:url('data:image/svg+xml;utf8,<svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg"><circle cx="50" cy="50" r="50"/></svg>');mask-image:url('data:image/svg+xml;utf8,<svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg"><circle cx="50" cy="50" r="50"/></svg>');mask-mode:alpha;-webkit-mask-position:center;mask-position:center;-webkit-mask-repeat:no-repeat;mask-repeat:no-repeat;-webkit-mask-size:contain;mask-size:contain}}:root :where(.wp-block-image.is-style-rounded img,.wp-block-image .is-style-rounded img){border-radius:9999px}.wp-block-image figure{margin:0}.wp-lightbox-container{display:flex;flex-direction:column;position:relative}.wp-lightbox-container img{cursor:zoom-in}.wp-lightbox-container img:hover+button{opacity:1}.wp-lightbox-container button{align-items:center;backdrop-filter:blur(16px) saturate(180%);background-color:#5a5a5a40;border:none;border-radius:4px;cursor:zoom-in;display:flex;height:20px;justify-content:center;opacity:0;padding:0;position:absolute;right:16px;text-align:center;top:16px;width:20px;z-index:100}@media not (prefers-reduced-motion){.wp-lightbox-container button{transition:opacity .2s ease}}.wp-lightbox-container button:focus-visible{outline:3px auto #5a5a5a40;outline:3px auto -webkit-focus-ring-color;outline-offset:3px}.wp-lightbox-container button:hover{cursor:pointer;opacity:1}.wp-lightbox-container button:focus{opacity:1}.wp-lightbox-container button:focus,.wp-lightbox-container button:hover,.wp-lightbox-container button:not(:hover):not(:active):not(.has-background){background-color:#5a5a5a40;border:none}.wp-lightbox-overlay{box-sizing:border-box;cursor:zoom-out;height:100vh;left:0;overflow:hidden;position:fixed;top:0;visibility:hidden;width:100%;z-index:100000}.wp-lightbox-overlay .wp-lightbox-close-button{align-items:center;cursor:pointer;display:flex;font-family:inherit;gap:8px;justify-content:center;line-height:1;min-height:40px;min-width:40px;padding:0 4px;position:absolute;right:calc(env(safe-area-inset-right) + 16px);top:calc(env(safe-area-inset-top) + 16px);z-index:5000000}.wp-lightbox-overlay .wp-lightbox-close-button:focus,.wp-lightbox-overlay .wp-lightbox-close-button:hover,.wp-lightbox-overlay .wp-lightbox-close-button:not(:hover):not(:active):not(.has-background){background:none;border:none}.wp-lightbox-overlay .wp-lightbox-close-button:has(.wp-lightbox-close-text:not([hidden])) .wp-lightbox-close-icon svg{height:1em;width:1em}.wp-lightbox-overlay .wp-lightbox-close-icon svg{display:block}.wp-lightbox-overlay .wp-lightbox-navigation-button-next,.wp-lightbox-overlay .wp-lightbox-navigation-button-prev{align-items:center;bottom:16px;cursor:pointer;display:flex;font-family:inherit;gap:4px;justify-content:center;line-height:1;min-height:40px;min-width:40px;padding:0 8px;position:absolute;z-index:2000002}.wp-lightbox-overlay .wp-lightbox-navigation-button-next[hidden],.wp-lightbox-overlay .wp-lightbox-navigation-button-prev[hidden]{display:none}@media (min-width:960px){.wp-lightbox-overlay .wp-lightbox-navigation-button-next,.wp-lightbox-overlay .wp-lightbox-navigation-button-prev{bottom:50%;transform:translateY(-50%)}}.wp-lightbox-overlay .wp-lightbox-navigation-button-next:focus,.wp-lightbox-overlay .wp-lightbox-navigation-button-next:hover,.wp-lightbox-overlay .wp-lightbox-navigation-button-next:not(:hover):not(:active):not(.has-background),.wp-lightbox-overlay .wp-lightbox-navigation-button-prev:focus,.wp-lightbox-overlay .wp-lightbox-navigation-button-prev:hover,.wp-lightbox-overlay .wp-lightbox-navigation-button-prev:not(:hover):not(:active):not(.has-background){background:none;border:none;padding:0 8px}.wp-lightbox-overlay .wp-lightbox-navigation-button-next:has(.wp-lightbox-navigation-text:not([hidden])) .wp-lightbox-navigation-icon svg,.wp-lightbox-overlay .wp-lightbox-navigation-button-prev:has(.wp-lightbox-navigation-text:not([hidden])) .wp-lightbox-navigation-icon svg{display:block;height:1.5em;width:1.5em}.wp-lightbox-overlay .wp-lightbox-navigation-button-prev{left:calc(env(safe-area-inset-left) + 16px)}.wp-lightbox-overlay .wp-lightbox-navigation-button-next{right:calc(env(safe-area-inset-right) + 16px)}.wp-lightbox-overlay .wp-lightbox-navigation-icon svg{vertical-align:middle}.wp-lightbox-overlay .lightbox-image-container{height:var(--wp--lightbox-container-height);left:50%;overflow:hidden;position:absolute;top:50%;transform:translate(-50%,-50%);transform-origin:top left;width:var(--wp--lightbox-container-width);z-index:2000001}.wp-lightbox-overlay .wp-block-image{align-items:center;box-sizing:border-box;display:flex;height:100%;justify-content:center;margin:0;position:relative;transform-origin:0 0;width:100%;z-index:3000000}.wp-lightbox-overlay .wp-block-image img{height:var(--wp--lightbox-image-height);min-height:var(--wp--lightbox-image-height);min-width:var(--wp--lightbox-image-width);width:var(--wp--lightbox-image-width)}.wp-lightbox-overlay .wp-block-image figcaption{display:none}.wp-lightbox-overlay button{background:none;border:none}.wp-lightbox-overlay .scrim{background-color:#fff;height:100%;opacity:.9;position:absolute;width:100%;z-index:2000000}.wp-lightbox-overlay.active{visibility:visible}@media not (prefers-reduced-motion){.wp-lightbox-overlay.active{animation:turn-on-visibility .25s both}.wp-lightbox-overlay.active img{animation:turn-on-visibility .35s both}.wp-lightbox-overlay.show-closing-animation:not(.active){animation:turn-off-visibility .35s both}.wp-lightbox-overlay.show-closing-animation:not(.active) img{animation:turn-off-visibility .25s both}.wp-lightbox-overlay.zoom.active{animation:none;opacity:1;visibility:visible}.wp-lightbox-overlay.zoom.active .lightbox-image-container{animation:lightbox-zoom-in .4s}.wp-lightbox-overlay.zoom.active .lightbox-image-container img{animation:none}.wp-lightbox-overlay.zoom.active .scrim{animation:turn-on-visibility .4s forwards}.wp-lightbox-overlay.zoom.show-closing-animation:not(.active){animation:none}.wp-lightbox-overlay.zoom.show-closing-animation:not(.active) .lightbox-image-container{animation:lightbox-zoom-out .4s}.wp-lightbox-overlay.zoom.show-closing-animation:not(.active) .lightbox-image-container img{animation:none}.wp-lightbox-overlay.zoom.show-closing-animation:not(.active) .scrim{animation:turn-off-visibility .4s forwards}}@keyframes show-content-image{0%{visibility:hidden}99%{visibility:hidden}to{visibility:visible}}@keyframes turn-on-visibility{0%{opacity:0}to{opacity:1}}@keyframes turn-off-visibility{0%{opacity:1;visibility:visible}99%{opacity:0;visibility:visible}to{opacity:0;visibility:hidden}}@keyframes lightbox-zoom-in{0%{transform:translate(calc((-100vw + var(--wp--lightbox-scrollbar-width))/2 + var(--wp--lightbox-initial-left-position)),calc(-50vh + var(--wp--lightbox-initial-top-position))) scale(var(--wp--lightbox-scale))}to{transform:translate(-50%,-50%) scale(1)}}@keyframes lightbox-zoom-out{0%{transform:translate(-50%,-50%) scale(1);visibility:visible}99%{visibility:visible}to{transform:translate(calc((-100vw + var(--wp--lightbox-scrollbar-width))/2 + var(--wp--lightbox-initial-left-position)),calc(-50vh + var(--wp--lightbox-initial-top-position))) scale(var(--wp--lightbox-scale));visibility:hidden}}
+/*# sourceURL=https://www.docosan.com/blog/wp-includes/blocks/image/style.min.css */
+</style>
+<style id="wp-block-list-inline-css">
+ol,ul{box-sizing:border-box}:root :where(.wp-block-list.has-background){padding:1.25em 2.375em}
+/*# sourceURL=https://www.docosan.com/blog/wp-includes/blocks/list/style.min.css */
+</style>
+<style id="wp-block-paragraph-inline-css">
+.is-small-text{font-size:.875em}.is-regular-text{font-size:1em}.is-large-text{font-size:2.25em}.is-larger-text{font-size:3em}.has-drop-cap:not(:focus):first-letter{float:left;font-size:8.4em;font-style:normal;font-weight:100;line-height:.68;margin:.05em .1em 0 0;text-transform:uppercase}body.rtl .has-drop-cap:not(:focus):first-letter{float:none;margin-left:.1em}p.has-drop-cap.has-background{overflow:hidden}:root :where(p.has-background){padding:1.25em 2.375em}:where(p.has-text-color:not(.has-link-color)) a{color:inherit}p.has-text-align-left[style*="writing-mode:vertical-lr"],p.has-text-align-right[style*="writing-mode:vertical-rl"]{rotate:180deg}
+/*# sourceURL=https://www.docosan.com/blog/wp-includes/blocks/paragraph/style.min.css */
+</style>
+<style id="wp-block-group-inline-css">
+.wp-block-group{box-sizing:border-box}:where(.wp-block-group.wp-block-group-is-layout-constrained){position:relative}
+/*# sourceURL=https://www.docosan.com/blog/wp-includes/blocks/group/style.min.css */
+</style>
+<style id="core-block-supports-inline-css">
+.wp-container-core-group-is-layout-e0d7b1d8{flex-wrap:nowrap;}
+/*# sourceURL=core-block-supports-inline-css */
+</style>
+
+</head>
+
+<body class="wp-singular post-template-default single single-post postid-104345 single-format-standard wp-custom-logo wp-theme-docoblog_s no-sidebar">
+			<!-- Đoạn mã Google Tag Manager (noscript) được thêm bởi Site Kit -->
+		<noscript>
+			<iframe src="https://www.googletagmanager.com/ns.html?id=GTM-TMTNWPQ" height="0" width="0" style="display:none;visibility:hidden"></iframe>
+		</noscript>
+		<!-- Kết thúc đoạn mã Google Tag Manager (noscript) được thêm bởi Site Kit -->
+			<div id="page" class="site">
+		<a class="skip-link screen-reader-text"
+			href="#primary">Skip to content</a>
+
+		<header id="masthead" class="site-header">
+			<div class="header-main-wrapper">
+				<div class="site-branding__container">
+					<div class="site-branding">
+						<a href="https://www.docosan.com/blog/" class="custom-logo-link" rel="home"><img class="custom-logo" width="300" height="54" width="300" height="64" src="https://www.docosan.com/blog/wp-content/uploads/2026/05/header.70e62866.svg" class="custom-logo" alt="Docosan Blog Site" decoding="async" /></a>					</div><!-- .site-branding -->
+											<div class="hide_on_tablet">
+							<div class="navigation-container d-flex justify-content-center">
+								<nav id="site-navigation" class="main-navigation desktop">
+									<span class="popup-arrow"></span>
+									<div class="menu"><ul>
+<li class="page_item page-item-114604"><a href="https://www.docosan.com/blog/bai-viet-duoc-quan-tam-nhieu-nhat/">#114604 (không đề)</a></li>
+<li class="page_item page-item-114883"><a href="https://www.docosan.com/blog/bai-viet-moi-nhat/">Bài viết mới nhất</a></li>
+<li class="page_item page-item-114260"><a href="https://www.docosan.com/blog/cares-product-widget/">Cares Product Widget</a></li>
+<li class="page_item page-item-150284"><a href="https://www.docosan.com/blog/cua-hang/">Cửa hàng</a></li>
+<li class="page_item page-item-114917"><a href="https://www.docosan.com/blog/en-cares-product-widget/">EN Cares Product Widget</a></li>
+<li class="page_item page-item-150285"><a href="https://www.docosan.com/blog/gio-hang/">Giỏ hàng</a></li>
+<li class="page_item page-item-82397"><a href="https://www.docosan.com/blog/">Home</a></li>
+<li class="page_item page-item-2"><a href="https://www.docosan.com/blog/sample-page/">Sample Page</a></li>
+<li class="page_item page-item-150287"><a href="https://www.docosan.com/blog/tai-khoan/">Tài khoản</a></li>
+<li class="page_item page-item-150286"><a href="https://www.docosan.com/blog/thanh-toan/">Thanh toán</a></li>
+<li class="page_item page-item-115467"><a href="https://www.docosan.com/blog/top-bai-viet-danh-cho-me-va-be/">Top bài viết nổi bật dành cho mẹ và bé</a></li>
+</ul></div>
+								</nav><!-- #site-navigation -->
+
+								<div class="menu-item has-mega-menu" style="display: flex; justify-content: center;">
+									<a style="font-size: 14px; color:#333333 ; font-family: 'Roboto-light';">Dịch vụ sức
+										khỏe <i class="fa fa-chevron-down"
+											style="font-size: 12px;font-weight: 600;"></i></a>
+
+									<div class="mega-menu-container">
+										<div class="mega-menu" >
+											<div class="mega-menu-left">
+												<p style="color: #4ABFA4; font-family: 'Roboto-light'; margin-left: 60px">
+													CHUYÊN MỤC</p>
+												<ul class="service-category-menu">
+													<div class="row">
+														<div class="col">
+															<div class="content"
+																style="display: flex; align-items: center;">
+																<div class="icon-service">
+																	<img src="https://www.docosan.com/blog/wp-content/themes/docoblog_s/assets/svgs/submenu/clinical_notes.svg"
+																		alt="Icon" />
+																</div>
+																<div>
+																	<a href="https://www.docosan.com/chuyen-khoa/bac-si-gia-dinh-s5"
+																		style="font-size: 1em; margin-bottom: 4px; color: #002E63;">Tư
+																		vấn trước khám chuyên sâu</a>
+																	<p style="font-size: 0.8em; margin-top: 0;">Tiết kiệm
+																		chi phí - Hiệu quả điều trị</p>
+																</div>
+															</div>
+														</div>
+														<div class="col">
+															<div class="content"
+																style="display: flex; align-items: center;">
+																<div class="icon-service">
+																	<img src="https://www.docosan.com/blog/wp-content/themes/docoblog_s/assets/svgs/submenu/nutrition.svg"
+																		alt="Icon" />
+																</div>
+																<div>
+																	<a href="https://www.docosan.com/chuyen-khoa/dinh-duong-s4"
+																		style="font-size: 1em; margin-bottom: 4px; color: #002E63;">Tư
+																		vấn dinh dưỡng</a>
+																	<p style="font-size: 0.8em; margin-top: 0;">Ăn đúng -
+																		Sống khỏe</p>
+																</div>
+															</div>
+														</div>
+													</div>
+													<div class="row">
+														<div class="col">
+															<div class="content"
+																style="display: flex; align-items: center;">
+																<div class="icon-service">
+																	<img src="https://www.docosan.com/blog/wp-content/themes/docoblog_s/assets/svgs/submenu/diversity_1.svg"
+																		alt="Icon" />
+																</div>
+																<div>
+																	<a href="https://www.docosan.com/bac-si-chuyen-khoa/tam-ly"
+																		style="font-size: 1em; margin-bottom: 4px; color: #002E63;">Tư
+																		vấn tâm lý</a>
+																	<p style="font-size: 0.8em; margin-top: 0;">Lắng nghe -
+																		Thấu hiểu - Đồng hành</p>
+																</div>
+															</div>
+														</div>
+														<div class="col">
+															<div class="content"
+																style="display: flex; align-items: center;">
+																<div class="icon-service">
+																	<img src="https://www.docosan.com/blog/wp-content/themes/docoblog_s/assets/svgs/submenu/healthicons_fetus-24px.svg"
+																		alt="Icon" />
+																</div>
+																<div>
+																	<a href="https://www.docosan.com/phong-kham/benh-vien-quoc-te-city---city-international-hospital-(cih)-371"
+																		style="font-size: 1em; margin-bottom: 4px; color: #002E63;">Tư
+																		vấn IVF</a>
+																	<p style="font-size: 0.8em; margin-top: 0;">Bắt đầu hành
+																		trình làm cha mẹ</p>
+																</div>
+															</div>
+														</div>
+													</div>
+													<div class="row">
+														<div class="col">
+															<div class="content"
+																style="display: flex; align-items: center;">
+																<div class="icon-service">
+																	<img src="https://www.docosan.com/blog/wp-content/themes/docoblog_s/assets/svgs/submenu/family_home.svg"
+																		alt="Icon" />
+																</div>
+																<div>
+																	<a
+																		style="margin-bottom: 4px; color: #002E63;">Điều
+																		dưỡng 24/7</a>
+																	<p style="font-size: 0.8em; margin-top: 0;">Chăm sóc sức
+																		khỏe tại viện, nhà</p>
+																</div>
+															</div>
+														</div>
+													</div>
+												</ul>
+											</div>
+										<div class="vl"></div>
+											<div class="mega-menu-right">
+												<div class="title-banner">
+													<p style="color: #4ABFA4; font-family: 'Roboto-light';">NỔI BẬT</p>
+													<div class="banner-menu" style="aspect-ratio: 3 / 2; margin-top: -15px">
+														<img src="https://www.docosan.com/blog/wp-content/uploads/2026/04/Banner-4.jpg"
+															alt="Banner"
+															style="width: 100%; height: 100%; object-fit: cover; cursor: pointer;"
+															onclick="window.open('https://dsmes.diab.com.vn?utm_source=service_banner&utm_medium=tmsg1', '_blank');" />
+													</div>
+												</div>
+												<div class="banner-menu" style="aspect-ratio: 3 / 2;">
+													<img src="https://www.docosan.com/blog/wp-content/uploads/2025/05/Service-banner.jpg"
+														alt="Banner"
+														style="width: 100%; height: 100%; object-fit: cover; cursor: pointer;"
+														onclick="window.open('https://diab.com.vn/giam-can-an-toan/?utm_source=service_banner&utm_medium=giamcan1', '_blank');" />
+												</div>
+												<div class="banner-menu" style="aspect-ratio: 3 / 2;">
+													<img src="https://www.docosan.com/blog/wp-content/uploads/2025/05/5-4-Service-banner.jpg"
+														alt="Banner"
+														style="width: 100%; height: 100%; object-fit: cover; cursor: pointer;"
+														onclick="window.open('https://www.docosan.com/phong-kham/benh-vien-mat-sai-gon-cach-mang-thang-8-917?utm_source=service_banner&utm_medium=msg1', '_blank');" />
+												</div>
+												<div class="banner-menu" style="aspect-ratio: 3 / 2;">
+													<img src="https://www.docosan.com/blog/wp-content/uploads/2025/05/Service-banner-01.jpg"
+														alt="Banner"
+														style="width: 100%; height: 100%; object-fit: cover; cursor: pointer;"
+														onclick="window.open('https://www.docosan.com/chuyen-khoa?utm_source=service_banner&utm_medium=category', '_blank');" />
+												</div>
+											</div>
+										</div>
+									</div>
+								</div>
+<!-- 								<div class="medical-store-desktop">
+									<a href="https://cares.docosan.com/"
+										style="font-size: 14px; color:#333333; font-family: 'Roboto-light';">Cửa hàng y tế</a>
+								</div> -->
+								
+								<div class="block-medical-desktop">
+										<button class="medical-store-btn-desktop"
+										onclick="window.location.href='https://cares.docosan.com/'">
+										<img src="https://www.docosan.com/blog/wp-content/uploads/2026/04/storefront_red.svg"
+											alt="store icon" class="icon" />
+										Cửa hàng y tế
+									</button>
+									<div style="margin-right: 0px !important;width: 1px;height: 40px;background-color: #BFBFBF;"></div>
+								</div>
+							
+								<div class="booking-btn" style="display: inline-flex;">
+									<a href="https://cares.docosan.com/collections/medlatec"
+										style="font-size: 14px; color:#D62D68;border-radius: 10px; padding: 8px 16px; background-color: #fff; border: 1px solid #D62D68; margin-right: 8px; width: 186px; height: 40px; display: inline-flex; align-items: center; justify-content: center; gap: 5px">
+										<div>
+											<img src="https://www.docosan.com/blog/wp-content/themes/docoblog_s/assets/svgs/submenu/vaccines.svg"
+												alt="Icon" />
+										</div>Xét nghiệm tại nhà
+									</a>
+									<a href="https://www.docosan.com/co-so-y-te"
+										style="font-size: 14px; color:#FFFFFF;border-radius: 10px; padding: 8px 16px; background-color: #D62D68; border: 1px solid #D62D68; width: 165px; height: 40px; display: flex; align-items: center; justify-content: center;gap: 5px"><img
+											src="https://www.docosan.com/blog/wp-content/themes/docoblog_s/assets/svgs/submenu/edit_calendar.svg"
+											alt="Icon" />Đặt lịch khám</a>
+								</div>
+
+														<div class="show_on_tablet">
+								<div class="navigation-container">
+									<button class="medical-store-btn"
+										onclick="window.location.href='https://cares.docosan.com/'">
+										<img src="https://www.docosan.com/blog/wp-content/uploads/2026/04/storefront_red.svg"
+											alt="store icon" class="icon" />
+										Cửa hàng y tế
+									</button>
+									<nav id="site-mobile-navigation" class="main-navigation mobile">
+										<span class="popup-arrow"></span>
+										<a class="menu-toggle" aria-label="Mobile menu burger" href="#"
+											aria-controls="primary-mobile-menu" aria-expanded="false">
+											<input type="checkbox" />
+											<span></span><span></span><span></span>
+										</a>
+										<div class="mobile-overlay"></div>
+										<div class="menu-primary-mobile-container"><ul id="primary-mobile-menu" class="mobile-menu"><li id="menu-item-81912" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-home menu-item-81912"><a href="https://www.docosan.com/blog/">Trang chủ<img src="https://www.docosan.com/blog/wp-content/uploads/2023/07/home.svg" alt="icon"></a></li>
+<li id="menu-item-165378" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-165378"><a href="https://www.docosan.com/">Đặt lịch khám</a></li>
+<li id="menu-item-81913" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-81913"><a href="https://cares.docosan.com/collections/xet-nghiem-tai-nha-1">Xét nghiệm tại nhà</a></li>
+<li id="menu-item-81918" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-home menu-item-81918"><a href="https://www.docosan.com/blog/">Thông tin sức khỏe</a></li>
+<li id="menu-item-81915" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-81915"><a href="https://www.docosan.com/chuyen-khoa">Chuyên khoa</a></li>
+<li id="menu-item-81917" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-81917"><a href="https://www.docosan.com/blog/tip/">Cẩm nang sống khoẻ</a></li>
+</ul></div>
+
+									</nav><!-- #site-navigation -->
+								</div>
+							</div>
+						</div>
+						<div class="search-form__container" style="display: none;">
+							<form action="https://www.docosan.com/blog" method="get">
+	<input placeholder="Tìm kiếm chủ đề quan tâm." type="text" name="s" id="search" value="" />
+	<button type="submit" class="search-button" aria-label="Search"><i class="fa fa-search"></i></button>
+</form>						</div>
+
+					</div>
+
+											<div class="mobile-fixed-actions">
+							<button class="btn btn-outline"
+								onclick="location.href='https://cares.docosan.com/collections/medlatec'">
+								<img src="https://www.docosan.com/blog/wp-content/uploads/2026/05/vaccines.svg"
+									alt="Xét nghiệm" class="btn-icon" />Xét nghiệm
+							</button>
+							<button class="btn btn-primary"
+								onclick="location.href='https://www.docosan.com/co-so-y-te?page=1&keyword=&name=Bác sĩ &amp; Phòng khám'">
+								<img src="https://www.docosan.com/blog/wp-content/uploads/2026/05/edit_calendar.svg"
+									alt="Đặt lịch khám" class="btn-icon" />Đặt lịch khám
+							</button>
+						</div>
+					
+
+		</header>
+
+		<script>
+			document.addEventListener('DOMContentLoaded', function () {
+				const mobileActions = document.querySelector('.mobile-fixed-actions');
+				let lastScrollTop = window.scrollY || document.documentElement.scrollTop;
+				let scrollTimeout;
+
+				if (mobileActions) {
+					window.addEventListener('scroll', function () {
+						const scrollTop = window.scrollY || document.documentElement.scrollTop;
+
+						// Scrolling down
+						if (scrollTop > lastScrollTop) {
+							console.log("down")
+
+							mobileActions.style.setProperty('bottom', '-100px');
+							mobileActions.classList.add('hidden');
+
+
+							clearTimeout(scrollTimeout);
+							scrollTimeout = setTimeout(() => {
+								mobileActions.classList.remove('hidden');
+								mobileActions.style.setProperty('bottom', '0vh');
+							}, 1500);
+						} else if (scrollTop <= lastScrollTop) {
+							// Scrolling up
+							console.log("UP")
+							mobileActions.classList.remove('hidden');
+							mobileActions.style.setProperty('bottom', '0vh');
+						}
+
+						else {
+							mobileActions.classList.remove('hidden');
+						}
+
+						lastScrollTop = scrollTop <= 0 ? 0 : scrollTop;
+					});
+				}
+				// Set URL for WPForm
+				var urlField = document.getElementById('page_url');
+				if (urlField) {
+				  urlField.value = window.location.href;
+				}
+			});
+		</script>
+	<main id="primary" class="site-main">
+		<div id="block-16" class="widget_block"><nav aria-label="breadcrumbs" class="rank-math-breadcrumb"><p><a href="https://www.docosan.com/blog">Home</a><span class="separator"> - </span><a href="https://www.docosan.com/blog/doi-tac/">Bác sĩ &amp; Phòng khám</a><span class="separator"> - </span><span class="last">Top 6 bác sĩ dinh dưỡng tư vấn online uy tín</span></p></nav><p></p>
+</div><div id="block-15" class="widget_block">
+<div class="wp-block-group is-nowrap is-layout-flex wp-container-core-group-is-layout-e0d7b1d8 wp-block-group-is-layout-flex"><div class="widget widget_docosan_blog_ad">
+<div class="show_on_desktop ad-desktop">
+    <div class="ad-banner banner">
+                    <a href="https://www.docosan.com/phong-kham/diab-quan-2---trung-tam-dieu-tri-tich-hop-kiem-soat-can-nang---benh-man-tinh-816" aria-label="Ad" target="_blank" >
+                                                            <img decoding="async" src="https://www.docosan.com/blog/wp-content/uploads/2026/06/MEDIA-6_2200x440_SmallSize.jpg" alt="Ad" width="1283" height="256" loading="lazy">
+                                                </a>
+            </div>
+</div>
+</div></div>
+</div>		<div class="singe-post__container">
+			<div class="floating-container">
+				<div class="share">
+    <div class="container">
+        <div class="share--text">Chia sẻ:</div>
+        <div class="share-actions">
+            <div>
+                <a href="#" aria-label="Facebook"><img src="https://www.docosan.com/blog/wp-content/themes/docoblog_s/assets/img/fb-icon.svg" alt="Facebook" width="16" height="16" loading="lazy"></a>
+            </div>
+            <div data-oaid="579745863508352884" data-layout="2" data-color="blue" class="zalo-share-button">
+                <!-- <a href="#" class="zalo-share-button" aria-label="Zalo"><img src="https://www.docosan.com/blog/wp-content/themes/docoblog_s/assets/img/zalo.svg" alt="Zalo"  width="16" height="16" loading="lazy"></a> -->
+            </div>
+            <div>
+                <a href="#" aria-label="Twitter"><img src="https://www.docosan.com/blog/wp-content/themes/docoblog_s/assets/img/twitter-logo.svg" alt="Twitter"  width="16" height="16" loading="lazy"></a>
+            </div>
+            <div>
+                <a href="#" aria-label="Pinterest"><img src="https://www.docosan.com/blog/wp-content/themes/docoblog_s/assets/img/pinterest.svg" alt="Pinterest"  width="16" height="16" loading="lazy"></a>
+            </div>
+            <div>
+                <a href="#" aria-label="Bookmark">
+                    <svg width="18" height="18" viewBox="0 0 18 18" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M9 0.8125C13.6758 0.8125 17.4375 4.57422 17.4375 9.25C17.4375 13.9258 13.6758 17.6875 9 17.6875C4.32422 17.6875 0.5625 13.9258 0.5625 9.25C0.5625 4.57422 4.32422 0.8125 9 0.8125ZM9 16C12.7266 16 15.75 12.9766 15.75 9.25C15.75 5.52344 12.7266 2.5 9 2.5C5.27344 2.5 2.25 5.52344 2.25 9.25C2.25 12.9766 5.27344 16 9 16ZM10.8633 5.3125C11.3906 5.3125 11.8125 5.73438 11.8125 6.26172V12.0625C11.8125 12.5195 11.25 12.8008 10.8984 12.4844L9 10.9375L7.10156 12.4844C6.75 12.8008 6.1875 12.5195 6.1875 12.0625V6.26172C6.1875 5.73438 6.60938 5.3125 7.13672 5.3125H10.8633Z" fill="#072D60"/>
+                    </svg>
+                </a>
+            </div>
+            <div>
+                <a href="#" aria-label="Copy">
+                    <svg width="16" height="16" loading="lazy" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M14 0C15.0938 0 16 0.90625 16 2V9C16 10.0938 15.0938 11 14 11H7C5.90625 11 5 10.0938 5 9V2C5 0.90625 5.90625 0 7 0H14ZM14.5 9V2C14.5 1.71875 14.2812 1.5 14 1.5H7C6.71875 1.5 6.5 1.71875 6.5 2V9C6.5 9.28125 6.71875 9.5 7 9.5H14C14.2812 9.5 14.5 9.28125 14.5 9ZM9.5 14V12H11V14C11 15.0938 10.0938 16 9 16H2C0.90625 16 0 15.0938 0 14V7C0 5.90625 0.90625 5 2 5H4V6.5H2C1.71875 6.5 1.5 6.71875 1.5 7V14C1.5 14.2812 1.71875 14.5 2 14.5H9C9.28125 14.5 9.5 14.2812 9.5 14Z" fill="#072D60"/>
+                    </svg>
+                </a>
+            </div>
+
+        </div>
+    </div>
+</div>			</div>
+			<div class="single-post__article-container">
+				    <div class="container">		
+		<!--
+		<div class="mobile-fixed-actions">
+			<button class="btn btn-outline" onclick="location.href='https://cares.docosan.com/collections/xet-nghiem-tai-nha-1'">
+				<img src="https://www.docosan.com/blog/wp-content/uploads/2025/05/vaccines-copy.svg" alt="Xét nghiệm" class="btn-icon"/>Xét nghiệm
+			</button>
+			<button class="btn btn-primary" onclick="location.href='https://www.docosan.com/co-so-y-te?page=1&keyword=&name=Bác sĩ &amp; Phòng khám'">
+				<img src="https://www.docosan.com/blog/wp-content/uploads/2025/05/edit_calendar.svg" alt="Xét nghiệm" class="btn-icon" />Đặt lịch khám
+			</button>
+		</div>  -->
+		  <!-- JavaScript at the bottom of the body -->
+		
+        <article id="post-104345" class="post-104345 post type-post status-publish format-standard has-post-thumbnail hentry category-doi-tac category-dinh-duong">
+            <header class="entry-header">
+                <h1 class="entry-title">Top 6 bác sĩ dinh dưỡng tư vấn online uy tín</h1>            </header><!-- .entry-header -->
+                        <div class="entry-content">				
+			    <div class="post-info">
+                    <div class="date">
+                        <span><i class="fa fa-calendar-days"></i> Ngày cập nhật: <span class="the-date">22/12/25</span></span>
+                    </div>
+                        <div style="padding-left:7px">
+                            <span>Tác giả: <b><a href="https://www.docosan.com/blog/author/hao-tai/" target="_blank" aria-label="Tài Nữ Linh Hảo" style="color:#979797;">Tài Nữ Linh Hảo</a></b></span>
+                    </div>
+                </div>
+                <div class="google-news">
+                    <div class="wrapper">
+                        <div class="google-news-text">
+                            <a href="https://news.google.com/publications/CAAqBwgKMKnApwswlsu_Aw?ceid=VN:vi&oc=3" target="_blank">
+                                <span>Theo dõi Docosan trên</span>
+                                <div class="google-news-img">
+                                    <img src="https://www.docosan.com/blog/wp-content/themes/docoblog_s/assets/img/Docosan-Google-News.png" alt="Google News" width="75" height="16">
+                                </div>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                
+<p class="has-gray-200-background-color has-background wp-block-paragraph"><strong><span style="font-weight: 400;">Tư vấn dinh dưỡng online đang trở thành lựa chọn của nhiều người nhờ tính tiện lợi, đặc biệt với những ai không thể chủ động sắp xếp thời gian thăm khám trực tiếp tại phòng khám.</span> Trong bài viết dưới đây, <a href="https://www.docosan.com/" target="_blank" rel="noreferrer noopener">Docosan</a> sẽ chia sẻ cho bạn đọc 5 bác sĩ giàu kinh nghiệm trong lĩnh vực tư vấn dinh dưỡng và có tiếp nhận khám hình thức trực tuyến.</strong></p>
+
+
+
+<div id="toc_container" class="no_bullets"><p class="toc_title">T&oacute;m tắt nội dung</p><ul class="toc_list"><li><a href="#Tong_hop_6_bac_si_dinh_duong_tu_van_online"><span class="toc_number toc_depth_1">1</span> Tổng hợp 6 bác sĩ dinh dưỡng tư vấn online</a><ul><li><a href="#Thac_si_Bac_si_Tran_Vu_Lan_Huong_8211_Co_van_chuyen_mon_Dinh_duong_8211_Noi_tiet_cua_DiaB"><span class="toc_number toc_depth_2">1.1</span> Thạc sĩ, Bác sĩ Trần Vũ Lan Hương &#8211; Cố vấn chuyên môn Dinh dưỡng &#8211; Nội tiết của DiaB</a></li><li><a href="#Thac_si_Bac_si_Nguyen_Thi_Thanh_Dan_8211_Bac_si_dinh_duong_tu_van_online"><span class="toc_number toc_depth_2">1.2</span> Thạc sĩ Bác sĩ Nguyễn Thị Thanh Đan &#8211; Bác sĩ dinh dưỡng tư vấn online</a></li><li><a href="#Tien_si_Bac_si_Tran_Thi_Minh_Hanh"><span class="toc_number toc_depth_2">1.3</span> Tiến sĩ, Bác sĩ Trần Thị Minh Hạnh</a></li><li><a href="#Chuyen_gia_dinh_duong_Ho_Ngoc_Anh_Thu_Ginny"><span class="toc_number toc_depth_2">1.4</span> Chuyên gia dinh dưỡng Hồ Ngọc Anh Thư (Ginny)</a></li><li><a href="#Bac_si_Chuyen_khoa_I_Luu_Hong_Van_8211_Bac_si_dinh_duong_tu_van_online"><span class="toc_number toc_depth_2">1.5</span> Bác sĩ Chuyên khoa I Lưu Hồng Vân &#8211; Bác sĩ dinh dưỡng tư vấn online</a></li><li><a href="#Bac_si_Nguyen_Le_Hong_Van"><span class="toc_number toc_depth_2">1.6</span> Bác sĩ Nguyễn Lê Hồng Vân</a></li></ul></li></ul></div>
+<h2 class="wp-block-heading"><span id="Tong_hop_6_bac_si_dinh_duong_tu_van_online">Tổng hợp 6 bác sĩ dinh dưỡng tư vấn online</span></h2>
+
+
+
+<p class="wp-block-paragraph"><span style="font-weight: 400;">Khám online đang được </span>nhiều người lựa chọn nhờ sự tiện lợi, nhanh chóng, thủ tục đơn giản và giúp tiết kiệm đáng kể thời gian lẫn chi phí. Tư vấn dinh dưỡng cũng không không nằm ngoài xu hướng này.</p>
+<p><span style="font-weight: 400;">Người trưởng thànhlớn có thể chủ động đặt lịch hẹn hoặc cha mẹ có con nhỏ cần tư vấn dinh dưỡng cũng dễ dàng sắp xếp lịch gặp bác sĩ theo khung giờ phù hợp với nhu cầu và công việc cá nhân.</span></p>
+<p><span style="font-weight: 400;">Dưới đây là một số bác sĩ dinh dưỡng tư vấn online được nhiều người biết đến và tin tưởng đặt hẹn:</span></p>
+
+
+
+<h3 class="wp-block-heading"><span id="Thac_si_Bac_si_Tran_Vu_Lan_Huong_8211_Co_van_chuyen_mon_Dinh_duong_8211_Noi_tiet_cua_DiaB"><b>Thạc sĩ, Bác sĩ Trần Vũ Lan Hương &#8211; Cố vấn chuyên môn Dinh dưỡng &#8211; Nội tiết của DiaB</b></span></h3>
+<figure id="attachment_177094" aria-describedby="caption-attachment-177094" style="width: 800px" class="wp-caption alignnone"><img decoding="async" loading="lazy" class="wp-image-177094 size-full" src="https://www.docosan.com/blog/wp-content/uploads/2022/06/bac-si-dinh-duong-tphcm-1.jpg" alt="" width="800" height="500" srcset="https://www.docosan.com/blog/wp-content/uploads/2022/06/bac-si-dinh-duong-tphcm-1.jpg 800w, https://www.docosan.com/blog/wp-content/uploads/2022/06/bac-si-dinh-duong-tphcm-1-300x188.jpg 300w, https://www.docosan.com/blog/wp-content/uploads/2022/06/bac-si-dinh-duong-tphcm-1-768x480.jpg 768w" sizes="auto, (max-width: 800px) 100vw, 800px" /><figcaption id="caption-attachment-177094" class="wp-caption-text">Thạc sĩ, Bác sĩ Trần Vũ Lan Hương đã có hơn 19 năm kinh nghiệm trong tư vấn và điều trị nội tiết, dinh dưỡng</figcaption></figure>
+<p><a href="http://ths.bs" target="_blank" rel="noopener"><span style="font-weight: 400;">ThS.BS</span></a><span style="font-weight: 400;">.CKI. Trần Vũ Lan Hương hiện đang là Cố vấn chuyên môn Dinh dưỡng &#8211; Nội tiết của DiaB &#8211; Trung tâm điều trị tích hợp kiểm soát Cân nặng &#8211; Bệnh mãn tính, đồng thời là chủ nhiệm dự án Nutricolor &#8211; Dinh dưỡng Y khoa ứng dụng. Bác sĩ có 19 năm kinh nghiệm trong việc điều trị các bệnh liên quan đến nội tiết và dinh dưỡng, từng đảm nhiệm nhiều chức vụ quan trọng như:</span></p>
+<ul>
+<li style="font-weight: 400;" aria-level="1"><span style="font-weight: 400;">Nguyên Trưởng khoa Dinh dưỡng &#8211; Viện Y Dược học dân tộc TP.HCM.</span></li>
+<li style="font-weight: 400;" aria-level="1"><span style="font-weight: 400;">Nguyên Trưởng phòng Chỉ đạo tuyến &amp; Đào tạo &#8211; Bệnh viện thành phố Thủ Đức.</span></li>
+<li style="font-weight: 400;" aria-level="1"><span style="font-weight: 400;">Nguyên giảng viên giảng dạy thực hành &#8211; Bộ môn Dinh dưỡng &amp; An toàn thực phẩm &#8211; Trường Đại học Y khoa Phạm Ngọc Thạnh.</span></li>
+<li style="font-weight: 400;" aria-level="1"><span style="font-weight: 400;">Cộng tác viên các chương trình sức khỏe của đài truyền hình VTV, HTV, Vĩnh Long, Tây Ninh…, các báo Tuổi trẻ, VnExpress, Thanh Niên,&#8230; và là báo cáo viên của nhiều hội thảo về dinh dưỡng. </span></li>
+</ul>
+<p><span style="font-weight: 400;">Bạn có thể đặt lịch tư vấn dinh dưỡng online và tham khảo giá khám của Bác sĩ Hương </span><a href="https://www.docosan.com/bac-si/tran-vu-lan-huong-2969"><span style="font-weight: 400;">tại đây</span></a><span style="font-weight: 400;">.</span></p>
+
+
+
+
+
+<p><iframe loading="lazy"  style="height: 330px;" src="https://www.docosan.com/widget/doctor-info/2969?book=1&amp;utm_source=embed-widget" width="100%" frameborder="0"><span data-mce-type="bookmark" style="display: inline-block; width: 0px; overflow: hidden; line-height: 0;" class="mce_SELRES_start">﻿</span><span data-mce-type="bookmark" style="display: inline-block; width: 0px; overflow: hidden; line-height: 0;" class="mce_SELRES_end">﻿</span></iframe></p>
+
+
+
+<table style="border-collapse: collapse; width: 100%;">
+<tbody>
+<tr>
+<td style="border: 1px solid #ccc; padding: 8px;">
+<p style="text-align: center;"><b>Tên dịch vụ</b></p>
+</td>
+<td style="border: 1px solid #ccc; padding: 8px;">
+<p style="text-align: center;"><b>Giá khám</b></p>
+</td>
+</tr>
+<tr>
+<td style="border: 1px solid #ccc; padding: 8px;">
+<p><span style="font-weight: 400;">Tham vấn online trong 60 phút</span></p>
+</td>
+<td style="border: 1px solid #ccc; padding: 8px;">
+<p><span style="font-weight: 400;">2.000.000 VNĐ/gói khám</span></p>
+</td>
+</tr>
+<tr>
+<td style="border: 1px solid #ccc; padding: 8px;">
+<p><span style="font-weight: 400;">Tham vấn online trong 30 phút</span></p>
+</td>
+<td style="border: 1px solid #ccc; padding: 8px;">
+<p><span style="font-weight: 400;">900.000 VNĐ/gói khám</span></p>
+</td>
+</tr>
+</tbody>
+</table>
+<h3><span id="Thac_si_Bac_si_Nguyen_Thi_Thanh_Dan_8211_Bac_si_dinh_duong_tu_van_online">Thạc sĩ Bác sĩ Nguyễn Thị Thanh Đan &#8211; Bác sĩ dinh dưỡng tư vấn online</span></h3>
+
+
+
+
+
+<figure class="wp-block-image size-full">
+<figure id="attachment_177167" aria-describedby="caption-attachment-177167" style="width: 800px" class="wp-caption alignnone"><img decoding="async" loading="lazy" class="wp-image-177167 size-full" src="https://www.docosan.com/blog/wp-content/uploads/2021/12/bac-si-dinh-duong-tu-van-online-2-1.jpg" alt="" width="800" height="450" srcset="https://www.docosan.com/blog/wp-content/uploads/2021/12/bac-si-dinh-duong-tu-van-online-2-1.jpg 800w, https://www.docosan.com/blog/wp-content/uploads/2021/12/bac-si-dinh-duong-tu-van-online-2-1-300x169.jpg 300w, https://www.docosan.com/blog/wp-content/uploads/2021/12/bac-si-dinh-duong-tu-van-online-2-1-768x432.jpg 768w" sizes="auto, (max-width: 800px) 100vw, 800px" /><figcaption id="caption-attachment-177167" class="wp-caption-text">Thạc sĩ, bác sĩ Nguyễn Thị Thanh Đan được giới chuyên môn đánh giá cao tay nghề </figcaption></figure>
+</figure>
+
+
+
+<p>Thạc sĩ Bác sĩ Nguyễn Thị Thanh Đan là một trong số bác sĩ tư vấn dinh dưỡng cho bé được đông đảo phụ huynh tìm đến. Bác sĩ Đan tuy còn trẻ tuổi nhưng được giới chuyên môn đánh giá cao, đặc biệt trong lĩnh vực tư vấn dinh dưỡng cho trẻ sơ sinh và trẻ nhỏ. Bên cạnh đó, bác sĩ Đan không ngừng cố gắng trau đổi thêm kiến thức chuyên môn cũng như kỹ năng làm nghề để giúp nhiều trẻ nhận được sự tư vấn tốt nhất.</p>
+<p>
+
+</p>
+<p class="wp-block-paragraph">Bác sĩ Nguyễn Thị Thanh Đan đã có thời gian công tác tại Bệnh viện Nguyễn Tri Phương, Viện Y dược học Dân tộc. Hiện nay, bác sĩ đang làm việc tại Bệnh viện Quốc tế City và Phòng khám Nhi khoa Sunshine. Một số lĩnh vực chuyên môn điển hình của bác sĩ như: Chẩn đoán, tư vấn, chỉ định và theo dõi hiệu quả can thiệp dinh dưỡng, gồm dinh dưỡng tiết chế cho các bệnh nhân mãn tính, dinh dưỡng cho trẻ sơ sinh và trẻ nhỏ, dinh dưỡng cho phụ nữ mang thai,&#8230; Bên cạnh đó, bác sĩ còn tham gia giáo dục sức khỏe <a href="https://www.docosan.com/blog/dinh-duong/" target="_blank" rel="noreferrer noopener">dinh dưỡng</a> cho tuổi học đường.</p>
+<p>
+
+</p>
+<p class="wp-block-paragraph">Ngoài hình ảnh là một bác sĩ giỏi, bác sĩ còn tham gia giảng dạy tại Trường Đại học Y Phạm Ngọc Thạch.</p>
+<p><iframe loading="lazy"  style="height: 330px;" src="https://www.docosan.com/widget/doctor-info/549?book=1&amp;utm_source=embed-widget" width="100%" frameborder="0"></iframe></p>
+
+
+
+<h3 class="wp-block-heading"><span id="Tien_si_Bac_si_Tran_Thi_Minh_Hanh">Tiến sĩ, Bác sĩ Trần Thị Minh Hạnh</span></h3>
+
+
+
+<figure id="attachment_177168" aria-describedby="caption-attachment-177168" style="width: 800px" class="wp-caption alignnone"><img decoding="async" loading="lazy" class="wp-image-177168 size-full" src="https://www.docosan.com/blog/wp-content/uploads/2021/12/bac-si-dinh-duong-tu-van-online-3-1.jpg" alt="" width="800" height="450" srcset="https://www.docosan.com/blog/wp-content/uploads/2021/12/bac-si-dinh-duong-tu-van-online-3-1.jpg 800w, https://www.docosan.com/blog/wp-content/uploads/2021/12/bac-si-dinh-duong-tu-van-online-3-1-300x169.jpg 300w, https://www.docosan.com/blog/wp-content/uploads/2021/12/bac-si-dinh-duong-tu-van-online-3-1-768x432.jpg 768w" sizes="auto, (max-width: 800px) 100vw, 800px" /><figcaption id="caption-attachment-177168" class="wp-caption-text">Tiến sĩ, bác sĩ Trần Thị Minh Hạnh hoàn thành chương trình Tiến sĩ Dinh dưỡng tại Trường Đại học Tokushima Nhật Bản</figcaption></figure>
+<p class="wp-block-paragraph">Với hơn 20 năm kinh nghiệm khám, điều trị và tư vấn các bệnh lý liên quan đến dinh dưỡng, bác sĩ Trần Thị Minh Hạnh đã đạt được một số thành công nhất định trong quá trình làm việc. Bác sĩ đã hoàn thành chương trình Tiến sĩ Dinh dưỡng tại Trường Đại học Tokushima &#8211; Nhật Bản.</p>
+
+
+
+<p class="wp-block-paragraph">Hiện nay, bác sĩ Trần Thị Minh Hạnh đang công tác tại khoa Dinh dưỡng của Bệnh viện Hoàn Mỹ Phú Nhuận Sài Gòn và đảm nhận vị trí Tổng thư ký Hội Dinh dưỡng Thực phẩm TPHCM. Ngoài hình ảnh của một bác sĩ, bà còn tham gia thỉnh giảng bộ môn Dinh dưỡng tại Trường Đại học Y dược TPHCM và Trường Đại học Y khoa Phạm Ngọc Thạch.</p>
+
+
+
+<p class="wp-block-paragraph">Một trong những thế mạnh điển hình của bác sĩ Trần Thị Minh Hạnh:</p>
+
+
+
+<ul class="wp-block-list">
+<li>Khám và tư vấn dinh dưỡng cho trẻ em.</li>
+<li>Thăm khám và điều trị cho trẻ nhỏ có hệ tiêu hóa kém, khó hấp thụ dưỡng chất và bị rối loạn tiêu hóa.</li>
+<li>Điều trị béo phì cho mọi đối tượng.</li>
+</ul>
+
+
+
+<p class="wp-block-paragraph">Trong quá trình thăm khám bệnh, bác sĩ luôn tận tình với trẻ nhỏ. Mọi thắc mắc của quý phụ huynh luôn được bác sĩ làm rõ.</p>
+
+
+
+
+
+<p><iframe loading="lazy"  style="height: 330px;" src="https://www.docosan.com/widget/doctor-info/1368?book=1&amp;utm_source=embed-widget" width="100%" frameborder="0"></iframe></p>
+
+
+
+<h3 class="wp-block-heading"><span id="Chuyen_gia_dinh_duong_Ho_Ngoc_Anh_Thu_Ginny">Chuyên gia dinh dưỡng Hồ Ngọc Anh Thư (Ginny)</span></h3>
+
+
+
+<figure id="attachment_177170" aria-describedby="caption-attachment-177170" style="width: 800px" class="wp-caption alignnone"><img decoding="async" loading="lazy" class="wp-image-177170 size-full" src="https://www.docosan.com/blog/wp-content/uploads/2021/12/bac-si-dinh-duong-tu-van-online-5-1.jpg" alt="" width="800" height="450" srcset="https://www.docosan.com/blog/wp-content/uploads/2021/12/bac-si-dinh-duong-tu-van-online-5-1.jpg 800w, https://www.docosan.com/blog/wp-content/uploads/2021/12/bac-si-dinh-duong-tu-van-online-5-1-300x169.jpg 300w, https://www.docosan.com/blog/wp-content/uploads/2021/12/bac-si-dinh-duong-tu-van-online-5-1-768x432.jpg 768w" sizes="auto, (max-width: 800px) 100vw, 800px" /><figcaption id="caption-attachment-177170" class="wp-caption-text">Chuyên gia Dinh dưỡng Hồ Ngọc Anh Thư đã từng tu nghiệp tại Hoa Kỳ</figcaption></figure>
+<p class="wp-block-paragraph"><span style="font-weight: 400;">Trong danh sách bác sĩ tư vấn dinh dưỡng online thì không thể không nhắc đến chuyên gia Dinh dưỡng Tiết chế Hồ Ngọc Anh Thư. Sau khi hoàn thành khóa đào tạo ở Hoa Kỳ, bác sĩ đã trở về Việt Nam để công tác chính. Thế mạnh của bác sĩ là khám bệnh dinh dưỡng, tư vấn và giám sát thực đơn/ khẩu phần ăn cho các đối tượng, trong đó có trẻ nhỏ.</span></p>
+<p><span style="font-weight: 400;">Dù tuổi đời còn trẻ nhưng bác sĩ Hồ Ngọc Anh Thư vẫn khẳng định được tên tuổi của mình trên thương trường. Nhiều phụ huynh cho biết, bác sĩ không chỉ chẩn đoán đúng bệnh, tư vấn nhiệt tình mà còn yêu trẻ, thái độ niềm nở, nhiệt tình với bệnh nhân. Mọi thắc mắc của quý phụ huynh luôn được bác sĩ làm rõ từng chi tiết nhỏ. Thông qua đó, cha mẹ sẽ nhìn nhận được và có những sự điều chỉnh phù hợp nhằm giúp con trẻ phát triển toàn diện. </span></p>
+<p><span style="font-weight: 400;">Ngoài khám, tư vấn dinh dưỡng cho trẻ em, bác sĩ Hồ Ngọc Anh Thư còn khám và điều trị các bệnh tiêu hóa, </span><a href="https://www.docosan.com/blog/noi-tiet/tieu-duong/"><span style="font-weight: 400;">tiểu đường</span></a><span style="font-weight: 400;">, các bệnh liên quan đến tim mạch,… cho người lớn. Hiện nay, bác sĩ tư vấn online là chính, vì thế cha mẹ có thể đặt lịch hẹn khám để được gặp bác sĩ.</span></p>
+
+
+
+
+
+<p><iframe loading="lazy"  style="height: 330px;" src="https://www.docosan.com/widget/doctor-info/1078?book=1&amp;utm_source=embed-widget" width="100%" frameborder="0"></iframe></p>
+
+
+
+<h3 class="wp-block-heading"><span id="Bac_si_Chuyen_khoa_I_Luu_Hong_Van_8211_Bac_si_dinh_duong_tu_van_online">Bác sĩ Chuyên khoa I Lưu Hồng Vân &#8211; Bác sĩ dinh dưỡng tư vấn online</span></h3>
+
+
+
+<figure id="attachment_177169" aria-describedby="caption-attachment-177169" style="width: 800px" class="wp-caption alignnone"><img decoding="async" loading="lazy" class="wp-image-177169 size-full" src="https://www.docosan.com/blog/wp-content/uploads/2021/12/bac-si-dinh-duong-tu-van-online-4.jpg" alt="" width="800" height="450" srcset="https://www.docosan.com/blog/wp-content/uploads/2021/12/bac-si-dinh-duong-tu-van-online-4.jpg 800w, https://www.docosan.com/blog/wp-content/uploads/2021/12/bac-si-dinh-duong-tu-van-online-4-300x169.jpg 300w, https://www.docosan.com/blog/wp-content/uploads/2021/12/bac-si-dinh-duong-tu-van-online-4-768x432.jpg 768w" sizes="auto, (max-width: 800px) 100vw, 800px" /><figcaption id="caption-attachment-177169" class="wp-caption-text">Chuyên gia dinh dưỡng Lưu Hồng Vân đã có 13 năm kinh nghiệm trong điều trị các bệnh lý của trẻ em</figcaption></figure>
+<p class="wp-block-paragraph">Với hơn 13 năm kinh nghiệm trong lĩnh vực khám, tư vấn và điều trị các bệnh lý về trẻ em, bác sĩ Lưu Hồng Vân luôn là cái tên được đông đảo quý phụ huynh biết đến và tin tưởng để gửi gắm sức khỏe của con trẻ. </p>
+
+
+
+<p class="wp-block-paragraph">Bác sĩ Lưu Hồng Vân chuyên khám nhi tổng quát và tư vấn dinh dưỡng. Quy trình thăm khám bệnh ngắn gọn, giúp cha mẹ tiết kiệm tối đa thời gian nhưng vẫn đảm bảo các nước cơ bản nhằm đánh giá chuẩn xác tình trạng sức khỏe hiện tại. Dựa vào việc thăm khám, bác sĩ sẽ đưa ra hướng điều trị phù hợp.</p>
+
+
+
+<p class="wp-block-paragraph">Nếu có nhu cầu khám và tư vấn dinh dưỡng cho trẻ với bác sĩ Lưu Hồng Vân, bạn có thể liên hệ trực tiếp với Phòng khám Nhi khoa Sunshine hoặc theo sự chỉ dẫn dưới đây:</p>
+
+
+
+
+
+<p><iframe loading="lazy"  style="height: 330px;" src="https://www.docosan.com/widget/doctor-info/714?book=1&amp;utm_source=embed-widget" width="100%" frameborder="0"></iframe></p>
+
+
+
+<h3 class="wp-block-heading"><span id="Bac_si_Nguyen_Le_Hong_Van">Bác sĩ Nguyễn Lê Hồng Vân</span></h3>
+
+
+
+<figure id="attachment_177171" aria-describedby="caption-attachment-177171" style="width: 800px" class="wp-caption alignnone"><img decoding="async" loading="lazy" class="wp-image-177171 size-full" src="https://www.docosan.com/blog/wp-content/uploads/2021/12/bac-si-dinh-duong-tu-van-online-6-1.jpg" alt="" width="800" height="450" srcset="https://www.docosan.com/blog/wp-content/uploads/2021/12/bac-si-dinh-duong-tu-van-online-6-1.jpg 800w, https://www.docosan.com/blog/wp-content/uploads/2021/12/bac-si-dinh-duong-tu-van-online-6-1-300x169.jpg 300w, https://www.docosan.com/blog/wp-content/uploads/2021/12/bac-si-dinh-duong-tu-van-online-6-1-768x432.jpg 768w" sizes="auto, (max-width: 800px) 100vw, 800px" /><figcaption id="caption-attachment-177171" class="wp-caption-text">Bác sĩ Nguyễn Lê Hồng Vân đã từng công tác tại nhiều bệnh viện lớn trên địa bàn TP.HCM</figcaption></figure>
+<p class="wp-block-paragraph">Bác sĩ Nguyễn Lê Hồng Vân đã có hơn 15 năm kinh nghiệm trong lĩnh vực tư vấn và xây dựng chế độ dinh dưỡng cho trẻ em theo mọi đối tượng. Ngoài ra, bác sĩ còn tư vấn dinh dưỡng cho bà mẹ đang cho con bú. Đến thời điểm hiện tại, bác sĩ đã giúp không ít trẻ em khỏe mạnh và phát triển toàn diện.</p>
+
+
+
+<p class="wp-block-paragraph">Hiện nay, bác sĩ Nguyễn Lê Hồng Vân đang công tác tại Phòng khám Đa khoa Nhi Sài Gòn &#8211; Chi nhánh tại Đồng Nai. Thời gian trước đó, bác sĩ tham gia công tác tại nhiều bệnh viện lớn trực thuộc địa bàn thành phố Hồ Chí Minh như Bệnh viện Nhi đồng 1, Bệnh viện Chợ Rẫy, Bệnh viện Hoàn Mỹ,&#8230;</p>
+
+
+
+<p class="wp-block-paragraph">Bác sĩ Nguyễn Lê Hồng Vân không chỉ được đồng nghiệp đánh giá nhiệt huyết, tận tình, không ngừng học hỏi để nâng cao tay nghề mà còn được nhiều bệnh nhân nhi và cả quý phụ huynh quý mến bởi thái độ thân thiện, ân cần.</p>
+
+
+
+<p><iframe loading="lazy"  style="height: 330px;" src="https://www.docosan.com/widget/doctor-info/1141?book=1&amp;utm_source=embed-widget" width="100%" frameborder="0"></iframe></p>
+
+
+
+<p class="wp-block-paragraph"><span style="font-weight: 400;">Bài viết đã chia sẻ cho bạn đọc 5 bác sĩ dinh dưỡng tư vấn online được nhiều phụ huynh lẫn bệnh nhân tin tưởng. Hy vọng những thông tin vừa được chia sẻ sẽ giúp bạn tìm được vị bác sĩ phù hợp, đồng thời đặt lịch hẹn với bác sĩ mà bản thân cảm thấy phù hợp nhất. Nếu chưa biết cách thức đặt hẹn gặp bác sĩ,</span> hãy trao đổi với <a href="https://www.docosan.com/"><span style="font-weight: 400;">Docosan</span></a> để được hướng dẫn một cách chi tiết nhất.</p>
+
+            </div><!-- .entry-content -->
+            <footer class="entry-footer">
+                            </footer><!-- .entry-footer -->
+        </article><!-- #post-104345 -->
+    </div>
+    
+				<div id="docosan_blog_ad-14" class="widget_docosan_blog_ad">
+<div class="show_on_mobile ad-mobile">
+    <div class="ad-banner square">
+                    <a href="https://www.docosan.com/phong-kham/diab-quan-2---trung-tam-dieu-tri-tich-hop-kiem-soat-can-nang---benh-man-tinh-816" aria-label="Ad" target="_blank" >
+                                    <img src="https://www.docosan.com/blog/wp-content/uploads/2026/05/MEDIA-6_150x150.png" alt="Ad" width="520" height="520" loading="lazy">
+                            </a>
+            </div>
+</div>
+</div>			</div>
+			<div class="sidebar-container">
+				<div class="sidebar">
+					<div id="docosan_blog_ad-13" class="widget_docosan_blog_ad">
+<div class="show_on_desktop ad-desktop">
+    <div class="ad-banner square">
+                    <a href="https://www.docosan.com/phong-kham/diab-quan-2---trung-tam-dieu-tri-tich-hop-kiem-soat-can-nang---benh-man-tinh-816" aria-label="Ad" target="_blank" >
+                                                            <img src="https://www.docosan.com/blog/wp-content/uploads/2026/05/MEDIA-6_150x150.png" alt="Ad" width="520" height="520" loading="lazy">
+                                                </a>
+            </div>
+</div>
+</div>				</div>
+			</div>
+		</div>
+			</main><!-- #main -->
+
+	<script>
+		document.addEventListener('DOMContentLoaded', function() {
+			var post_id = 104345;
+			var xhr = new XMLHttpRequest();
+			
+			xhr.open('POST', 'https://www.docosan.com/blog/wp-admin/admin-ajax.php', true);
+			xhr.setRequestHeader('Content-Type', 'application/x-www-form-urlencoded; charset=UTF-8');
+			
+			xhr.onload = function() {
+				if (xhr.status === 200) {
+					var response = xhr.responseText;
+					// Display the updated views count wherever you want.
+					console.log('Total views: ' + response);
+				} else {
+					console.error('AJAX request failed with status: ' + xhr.status);
+				}
+			};
+			
+			xhr.onerror = function() {
+				console.error('AJAX request failed.');
+			};
+			
+			// Create a data string for the POST request
+			var data = 'action=docosan_blog_update_views_count&post_id=' + post_id;
+			
+			xhr.send(data);
+		});
+	</script>
+
+	<footer id="colophon" class="site-footer">
+		<div class="hide_on_tablet">
+			<div class="main-footer">
+				<div class="footer-main-wrapper">
+					<div class="site-info">
+												<div class="logo-container">
+							<a href="https://www.docosan.com/blog/" class="custom-logo-link" rel="home" aria-current="page">
+								<img src="https://www.docosan.com/blog/wp-content/uploads/2026/05/white-min.png" alt="Footer Logo" loading="lazy">
+							</a>
+						</div>
+						
+						<div class="site-company-address">
+							<b>CÔNG TY TNHH DOCOSAN VIETNAM</b><br />
+Giấy chứng nhận Đăng ký Doanh nghiệp số 0316247099, cấp ngày 27/04/2020 tại Sở Kế hoạch Đầu tư Thành phố Hồ Chí Minh<br />
+<br />
+<img src="https://www.docosan.com/blog/wp-content/uploads/2024/07/vietnam.svg" alt="" width="14" height="14"> Việt Nam<br />
+4.09 Tầng 4 Khối LA.3, 381-383 Nguyễn Duy Trinh, Phường Bình Trưng Tây, Thành phố Thủ Đức, Thành phố Hồ Chí Minh, Việt Nam<br />
+<br />
+<img src="https://www.docosan.com/blog/wp-content/uploads/2024/07/usaFlag.svg" alt="" width="14" height="14"> Hoa Kỳ<br />
+16192 Coastal Highway, Lewes, DE 19958, USA<br />
+<br />
+<a href="/cdn-cgi/l/email-protection" class="__cf_email__" data-cfemail="305c59555e585570545f535f43515e1e535f5d">[email&#160;protected]</a>, hotline: 0971786750						</div>
+					</div><!-- .site-info -->
+					<div class="footer-menu">
+						<div class="footer-menu__container">
+							<div id="footer-1" class="menu"><ul>
+<li class="page_item page-item-114604"><a href="https://www.docosan.com/blog/bai-viet-duoc-quan-tam-nhieu-nhat/">#114604 (không đề)</a></li>
+<li class="page_item page-item-114883"><a href="https://www.docosan.com/blog/bai-viet-moi-nhat/">Bài viết mới nhất</a></li>
+<li class="page_item page-item-114260"><a href="https://www.docosan.com/blog/cares-product-widget/">Cares Product Widget</a></li>
+<li class="page_item page-item-150284"><a href="https://www.docosan.com/blog/cua-hang/">Cửa hàng</a></li>
+<li class="page_item page-item-114917"><a href="https://www.docosan.com/blog/en-cares-product-widget/">EN Cares Product Widget</a></li>
+<li class="page_item page-item-150285"><a href="https://www.docosan.com/blog/gio-hang/">Giỏ hàng</a></li>
+<li class="page_item page-item-82397"><a href="https://www.docosan.com/blog/">Home</a></li>
+<li class="page_item page-item-2"><a href="https://www.docosan.com/blog/sample-page/">Sample Page</a></li>
+<li class="page_item page-item-150287"><a href="https://www.docosan.com/blog/tai-khoan/">Tài khoản</a></li>
+<li class="page_item page-item-150286"><a href="https://www.docosan.com/blog/thanh-toan/">Thanh toán</a></li>
+<li class="page_item page-item-115467"><a href="https://www.docosan.com/blog/top-bai-viet-danh-cho-me-va-be/">Top bài viết nổi bật dành cho mẹ và bé</a></li>
+</ul></div>
+						</div>
+						<div class="additional-links social-media">
+															<span><a href="https://www.facebook.com/docosan" target="_blank" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a></span>
+																						<span><a href="https://www.linkedin.com/company/docosan/ " target="_blank" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a></span>
+																						<span><a href="https://www.instagram.com/docosanhealth/ " target="_blank" aria-label="Instagram"><i class="fab fa-instagram"></i></a></span>
+																						<span><a href=" https://www.tiktok.com/@docosan.vietnam " target="_blank" aria-label="Tiktok"><i class="fab fa-tiktok"></i></a></span>
+																						<span><a href="https://twitter.com/DocosanHealth" target="_blank" aria-label="Twitter"><i class="fab fa-twitter"></i></a></span>
+																						<span><a href="https://www.youtube.com/@docosan1585" target="_blank" aria-label="Youtube"><i class="fab fa-youtube"></i></a></span>
+													</div>
+					</div>
+					<div class="footer-menu">
+						<div class="footer-menu__container">
+							<div id="footer-2" class="menu"><ul>
+<li class="page_item page-item-114604"><a href="https://www.docosan.com/blog/bai-viet-duoc-quan-tam-nhieu-nhat/">#114604 (không đề)</a></li>
+<li class="page_item page-item-114883"><a href="https://www.docosan.com/blog/bai-viet-moi-nhat/">Bài viết mới nhất</a></li>
+<li class="page_item page-item-114260"><a href="https://www.docosan.com/blog/cares-product-widget/">Cares Product Widget</a></li>
+<li class="page_item page-item-150284"><a href="https://www.docosan.com/blog/cua-hang/">Cửa hàng</a></li>
+<li class="page_item page-item-114917"><a href="https://www.docosan.com/blog/en-cares-product-widget/">EN Cares Product Widget</a></li>
+<li class="page_item page-item-150285"><a href="https://www.docosan.com/blog/gio-hang/">Giỏ hàng</a></li>
+<li class="page_item page-item-82397"><a href="https://www.docosan.com/blog/">Home</a></li>
+<li class="page_item page-item-2"><a href="https://www.docosan.com/blog/sample-page/">Sample Page</a></li>
+<li class="page_item page-item-150287"><a href="https://www.docosan.com/blog/tai-khoan/">Tài khoản</a></li>
+<li class="page_item page-item-150286"><a href="https://www.docosan.com/blog/thanh-toan/">Thanh toán</a></li>
+<li class="page_item page-item-115467"><a href="https://www.docosan.com/blog/top-bai-viet-danh-cho-me-va-be/">Top bài viết nổi bật dành cho mẹ và bé</a></li>
+</ul></div>
+						</div>
+						<div class="additional-links">
+							<div class="small white startup">Startup Việt Nam duy nhất là thành viên của:</div>
+														<img src="https://docosan.com/blog//wp-content/uploads/2023/07/HI-1.png" alt="Start up member image" width="205" height="75" loading="lazy">
+													</div>
+					</div>
+					<div class="footer-menu">
+						<div class="footer-menu__container">
+							<div id="footer-3" class="menu"><ul>
+<li class="page_item page-item-114604"><a href="https://www.docosan.com/blog/bai-viet-duoc-quan-tam-nhieu-nhat/">#114604 (không đề)</a></li>
+<li class="page_item page-item-114883"><a href="https://www.docosan.com/blog/bai-viet-moi-nhat/">Bài viết mới nhất</a></li>
+<li class="page_item page-item-114260"><a href="https://www.docosan.com/blog/cares-product-widget/">Cares Product Widget</a></li>
+<li class="page_item page-item-150284"><a href="https://www.docosan.com/blog/cua-hang/">Cửa hàng</a></li>
+<li class="page_item page-item-114917"><a href="https://www.docosan.com/blog/en-cares-product-widget/">EN Cares Product Widget</a></li>
+<li class="page_item page-item-150285"><a href="https://www.docosan.com/blog/gio-hang/">Giỏ hàng</a></li>
+<li class="page_item page-item-82397"><a href="https://www.docosan.com/blog/">Home</a></li>
+<li class="page_item page-item-2"><a href="https://www.docosan.com/blog/sample-page/">Sample Page</a></li>
+<li class="page_item page-item-150287"><a href="https://www.docosan.com/blog/tai-khoan/">Tài khoản</a></li>
+<li class="page_item page-item-150286"><a href="https://www.docosan.com/blog/thanh-toan/">Thanh toán</a></li>
+<li class="page_item page-item-115467"><a href="https://www.docosan.com/blog/top-bai-viet-danh-cho-me-va-be/">Top bài viết nổi bật dành cho mẹ và bé</a></li>
+</ul></div>
+						</div>
+						<div class="additional-links brands">
+															<a href="http://online.gov.vn/Home/WebDetails/66565" target="_blank">
+									<img src="https://docosan.com/blog//wp-content/uploads/2023/07/footer-brand.svg" alt="Footer Brand Image 1" width="150" height="55" loading="lazy">
+								</a>
+																						<a href="http://online.gov.vn/Home/AppDetails/1227 " target="_blank">
+									<img src="https://docosan.com/blog//wp-content/uploads/2023/07/footer-brand.svg" alt="Footer Brand Image 2" width="150" height="55" loading="lazy">
+								</a>
+														
+							<div style="padding-left: 10px;">
+								<a href="https://www.dmca.com/compliance/www.docosan.com" title="DMCA Compliance information for www.docosan.com">
+									<img style="width:130px" src="https://images.dmca.com/Badges/dmca-solid-bw-simple.png?ID=b4b9c908-ccfd-47d5-baa6-ee3e0b6faf8e" alt="DMCA compliant image" />
+								</a>
+								<script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script><script src="https://images.dmca.com/Badges/DMCABadgeHelper.min.js"> </script>
+							</div>
+							<div style="padding-left: 10px">
+								<a href="https://aacihealthcare.com/certificates/c408-2025-trust-vn/" title="AACI Compliance information for www.docosan.com">
+									<img style="width:130px" src="https://www.docosan.com/blog/wp-content/uploads/2026/05/@Trust-krug_medical-content-300x300-1.png" alt="AACI compliant image" />
+								</a>
+							</div>
+						</div>
+					</div>
+				</div>
+			</div>
+		</div>
+		<div class="show_on_tablet">
+			<div class="main-footer">
+				<div class="footer-main-wrapper">
+					<div class="site-info mobile">
+												<div class="logo-container">
+							<a href="https://www.docosan.com/blog/" class="custom-logo-link" rel="home" aria-current="page">
+								<img src="https://www.docosan.com/blog/wp-content/uploads/2026/05/white-min.png" alt="Footer Logo" loading="lazy">
+							</a>
+						</div>
+											</div><!-- .site-info -->
+					<div class="footer-menu">
+						<div class="footer-menu__container">
+							<div id="footer-mobile-1" class="menu"><ul>
+<li class="page_item page-item-114604"><a href="https://www.docosan.com/blog/bai-viet-duoc-quan-tam-nhieu-nhat/">#114604 (không đề)</a></li>
+<li class="page_item page-item-114883"><a href="https://www.docosan.com/blog/bai-viet-moi-nhat/">Bài viết mới nhất</a></li>
+<li class="page_item page-item-114260"><a href="https://www.docosan.com/blog/cares-product-widget/">Cares Product Widget</a></li>
+<li class="page_item page-item-150284"><a href="https://www.docosan.com/blog/cua-hang/">Cửa hàng</a></li>
+<li class="page_item page-item-114917"><a href="https://www.docosan.com/blog/en-cares-product-widget/">EN Cares Product Widget</a></li>
+<li class="page_item page-item-150285"><a href="https://www.docosan.com/blog/gio-hang/">Giỏ hàng</a></li>
+<li class="page_item page-item-82397"><a href="https://www.docosan.com/blog/">Home</a></li>
+<li class="page_item page-item-2"><a href="https://www.docosan.com/blog/sample-page/">Sample Page</a></li>
+<li class="page_item page-item-150287"><a href="https://www.docosan.com/blog/tai-khoan/">Tài khoản</a></li>
+<li class="page_item page-item-150286"><a href="https://www.docosan.com/blog/thanh-toan/">Thanh toán</a></li>
+<li class="page_item page-item-115467"><a href="https://www.docosan.com/blog/top-bai-viet-danh-cho-me-va-be/">Top bài viết nổi bật dành cho mẹ và bé</a></li>
+</ul></div>
+						</div>
+						
+					</div>
+					<div class="footer-menu">
+						<div class="footer-menu__container">
+							<div id="footer-mobile-2" class="menu"><ul>
+<li class="page_item page-item-114604"><a href="https://www.docosan.com/blog/bai-viet-duoc-quan-tam-nhieu-nhat/">#114604 (không đề)</a></li>
+<li class="page_item page-item-114883"><a href="https://www.docosan.com/blog/bai-viet-moi-nhat/">Bài viết mới nhất</a></li>
+<li class="page_item page-item-114260"><a href="https://www.docosan.com/blog/cares-product-widget/">Cares Product Widget</a></li>
+<li class="page_item page-item-150284"><a href="https://www.docosan.com/blog/cua-hang/">Cửa hàng</a></li>
+<li class="page_item page-item-114917"><a href="https://www.docosan.com/blog/en-cares-product-widget/">EN Cares Product Widget</a></li>
+<li class="page_item page-item-150285"><a href="https://www.docosan.com/blog/gio-hang/">Giỏ hàng</a></li>
+<li class="page_item page-item-82397"><a href="https://www.docosan.com/blog/">Home</a></li>
+<li class="page_item page-item-2"><a href="https://www.docosan.com/blog/sample-page/">Sample Page</a></li>
+<li class="page_item page-item-150287"><a href="https://www.docosan.com/blog/tai-khoan/">Tài khoản</a></li>
+<li class="page_item page-item-150286"><a href="https://www.docosan.com/blog/thanh-toan/">Thanh toán</a></li>
+<li class="page_item page-item-115467"><a href="https://www.docosan.com/blog/top-bai-viet-danh-cho-me-va-be/">Top bài viết nổi bật dành cho mẹ và bé</a></li>
+</ul></div>
+						</div>
+					</div>
+					<div class="footer-menu full-w-menu">
+						<div class="footer-menu__container">
+							<div id="footer-mobile-3" class="menu"><ul>
+<li class="page_item page-item-114604"><a href="https://www.docosan.com/blog/bai-viet-duoc-quan-tam-nhieu-nhat/">#114604 (không đề)</a></li>
+<li class="page_item page-item-114883"><a href="https://www.docosan.com/blog/bai-viet-moi-nhat/">Bài viết mới nhất</a></li>
+<li class="page_item page-item-114260"><a href="https://www.docosan.com/blog/cares-product-widget/">Cares Product Widget</a></li>
+<li class="page_item page-item-150284"><a href="https://www.docosan.com/blog/cua-hang/">Cửa hàng</a></li>
+<li class="page_item page-item-114917"><a href="https://www.docosan.com/blog/en-cares-product-widget/">EN Cares Product Widget</a></li>
+<li class="page_item page-item-150285"><a href="https://www.docosan.com/blog/gio-hang/">Giỏ hàng</a></li>
+<li class="page_item page-item-82397"><a href="https://www.docosan.com/blog/">Home</a></li>
+<li class="page_item page-item-2"><a href="https://www.docosan.com/blog/sample-page/">Sample Page</a></li>
+<li class="page_item page-item-150287"><a href="https://www.docosan.com/blog/tai-khoan/">Tài khoản</a></li>
+<li class="page_item page-item-150286"><a href="https://www.docosan.com/blog/thanh-toan/">Thanh toán</a></li>
+<li class="page_item page-item-115467"><a href="https://www.docosan.com/blog/top-bai-viet-danh-cho-me-va-be/">Top bài viết nổi bật dành cho mẹ và bé</a></li>
+</ul></div>
+						</div>
+					</div>
+				</div>
+				<div class="site-info mobile">
+					
+					<div class="site-company-address">
+						<b>CÔNG TY TNHH DOCOSAN VIETNAM</b><br />
+Giấy chứng nhận Đăng ký Doanh nghiệp số 0316247099, cấp ngày 27/04/2020 tại Sở Kế hoạch Đầu tư Thành phố Hồ Chí Minh<br />
+<br />
+<img src="https://www.docosan.com/blog/wp-content/uploads/2024/07/vietnam.svg" alt="" width="14" height="14"> Việt Nam<br />
+4.09 Tầng 4 Khối LA.3, 381-383 Nguyễn Duy Trinh, Phường Bình Trưng Tây, Thành phố Thủ Đức, Thành phố Hồ Chí Minh, Việt Nam<br />
+<br />
+<img src="https://www.docosan.com/blog/wp-content/uploads/2024/07/usaFlag.svg" alt="" width="14" height="14"> Hoa Kỳ<br />
+16192 Coastal Highway, Lewes, DE 19958, USA<br />
+<br />
+<a href="/cdn-cgi/l/email-protection" class="__cf_email__" data-cfemail="b0dcd9d5ded8d5f0d4dfd3dfc3d1de9ed3dfdd">[email&#160;protected]</a>, hotline: 0971786750					</div>
+					
+					<div class="flex">
+						<div class="additional-links">
+							<div class="white startup">Startup Việt Nam duy nhất là thành viên của:</div>
+														<img src="https://docosan.com/blog//wp-content/uploads/2023/07/HI-1.png" alt="Start up member image" width="205" height="75" loading="lazy">
+														
+							<div class="additional-links social-media" style="padding-top:20px">
+																	<span><a href="https://www.facebook.com/docosan" target="_blank" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a></span>
+																									<span><a href="https://www.linkedin.com/company/docosan/ " target="_blank" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a></span>
+																									<span><a href="https://www.instagram.com/docosanhealth/ " target="_blank" aria-label="Instagram"><i class="fab fa-instagram"></i></a></span>
+																									<span><a href=" https://www.tiktok.com/@docosan.vietnam " target="_blank" aria-label="Tiktok"><i class="fab fa-tiktok"></i></a></span>
+																									<span><a href="https://twitter.com/DocosanHealth" target="_blank" aria-label="Twitter"><i class="fab fa-twitter"></i></a></span>
+																									<span><a href="https://www.youtube.com/@docosan1585" target="_blank" aria-label="Youtube"><i class="fab fa-youtube"></i></a></span>
+															</div>
+						</div>						
+						<div class="additional-links brands">
+															<a href="http://online.gov.vn/Home/WebDetails/66565" target="_blank">
+									<img style="padding-top:10px" src="https://docosan.com/blog//wp-content/uploads/2023/07/footer-brand.svg" alt="Footer Brand Image 1" width="150" height="55" loading="lazy">
+								</a>
+																						<a href="http://online.gov.vn/Home/AppDetails/1227 " target="_blank">
+									<img src="https://docosan.com/blog//wp-content/uploads/2023/07/footer-brand.svg" alt="Footer Brand Image 2" width="150" height="55" loading="lazy">
+								</a>
+														<div style="padding-left: 10px">
+								<a href="https://www.dmca.com/compliance/www.docosan.com" title="DMCA Compliance information for www.docosan.com">
+									<img style="width:112px" src="https://images.dmca.com/Badges/dmca-solid-bw-simple.png?ID=b4b9c908-ccfd-47d5-baa6-ee3e0b6faf8e" alt="DMCA compliant image" />
+								</a>
+								<script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script><script src="https://images.dmca.com/Badges/DMCABadgeHelper.min.js"> </script>
+							</div>
+							<div style="padding-left: 10px">
+								<a href="https://aacihealthcare.com/certificates/c408-2025-trust-vn/" title="AACI Compliance information for www.docosan.com">
+									<img style="width:112px" src="https://www.docosan.com/blog/wp-content/uploads/2026/05/@Trust-krug_medical-content-300x300-1.png" alt="AACI compliant image" />
+								</a>
+							</div>
+						</div>
+					</div>					
+				</div>
+			</div>
+		</div>
+		<div class="copyright-container">
+			<div class="footer-main-wrapper">
+				<div class="copyright-menu">
+				<div id="copyright-menu" class="menu"><ul>
+<li class="page_item page-item-114604"><a href="https://www.docosan.com/blog/bai-viet-duoc-quan-tam-nhieu-nhat/">#114604 (không đề)</a></li>
+<li class="page_item page-item-114883"><a href="https://www.docosan.com/blog/bai-viet-moi-nhat/">Bài viết mới nhất</a></li>
+<li class="page_item page-item-114260"><a href="https://www.docosan.com/blog/cares-product-widget/">Cares Product Widget</a></li>
+<li class="page_item page-item-150284"><a href="https://www.docosan.com/blog/cua-hang/">Cửa hàng</a></li>
+<li class="page_item page-item-114917"><a href="https://www.docosan.com/blog/en-cares-product-widget/">EN Cares Product Widget</a></li>
+<li class="page_item page-item-150285"><a href="https://www.docosan.com/blog/gio-hang/">Giỏ hàng</a></li>
+<li class="page_item page-item-82397"><a href="https://www.docosan.com/blog/">Home</a></li>
+<li class="page_item page-item-2"><a href="https://www.docosan.com/blog/sample-page/">Sample Page</a></li>
+<li class="page_item page-item-150287"><a href="https://www.docosan.com/blog/tai-khoan/">Tài khoản</a></li>
+<li class="page_item page-item-150286"><a href="https://www.docosan.com/blog/thanh-toan/">Thanh toán</a></li>
+<li class="page_item page-item-115467"><a href="https://www.docosan.com/blog/top-bai-viet-danh-cho-me-va-be/">Top bài viết nổi bật dành cho mẹ và bé</a></li>
+</ul></div>
+				</div>
+				<div class="copyright-text">
+											<span>Bản quyền © Docosan 2023</span>
+									</div>
+			</div>
+		</div>
+	</footer><!-- #colophon -->
+</div><!-- #page -->
+<div class="btt-container">
+	<div class="back-to-top">
+		<a href="#" target="_blank" aria-label="Back to top"><i class="fa fa-chevron-up"></i></a>
+	</div>
+</div>
+
+
+<div class="cnb-single cnb-fixed cnb-bottom-right">
+    <div class="cnb-floating">
+        <a class="cnb-action" href="https://wa.me/84971786750" target="_blank" style="background-color: #009900; display: flex; justify-content: center; align-items: center; width: 55px; height: 55px; border-radius: 50%;">
+            <!-- This SVG replaces the <i>whatsapp</i> tag to ensure the logo shows up -->
+            <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 448 512" fill="white">
+                <path d="M380.9 97.1C339 55.1 283.2 32 223.9 32c-122.4 0-222 99.6-222 222 0 39.1 10.2 77.3 29.6 111L0 480l117.7-30.9c32.4 17.7 68.9 27 106.1 27h.1c122.3 0 224.1-99.6 224.1-222 0-59.3-25.2-115-67.1-157zm-157 341.6c-33.1 0-65.6-8.9-94-25.7l-6.7-4-69.8 18.3L72 359.2l-4.4-7c-18.5-29.4-28.2-63.3-28.2-98.2 0-101.7 82.8-184.5 184.6-184.5 49.3 0 95.6 19.2 130.4 54.1 34.8 34.9 56.2 81.2 56.1 130.5 0 101.8-84.9 184.6-186.6 184.6zm101.2-138.2c-5.5-2.8-32.8-16.2-37.9-18-5.1-1.9-8.8-2.8-12.5 2.8-3.7 5.6-14.3 18-17.6 21.8-3.2 3.7-6.5 4.2-12 1.4-5.5-2.8-23.2-8.5-44.2-27.3-16.3-14.5-27.4-32.5-30.6-37.9-3.2-5.5-.3-8.5 2.5-11.2 2.5-2.5 5.5-6.5 8.3-9.7 2.8-3.3 3.7-5.5 5.5-9.3 1.9-3.7.9-6.9-.5-9.7-1.4-2.8-12.5-30.1-17.1-41.2-4.5-10.8-9.1-9.3-12.5-9.5-3.2-.2-6.9-.2-10.6-.2-3.7 0-9.7 1.4-14.8 6.9-5.1 5.6-19.4 19-19.4 46.3 0 27.3 19.9 53.7 22.6 57.4 2.8 3.7 39.1 59.7 94.8 83.8 13.2 5.8 23.5 9.2 31.5 11.8 13.3 4.2 25.4 3.6 35 2.2 10.7-1.5 32.8-13.4 37.4-26.4 4.6-13 4.6-24.1 3.2-26.4-1.3-2.5-5-3.9-10.5-6.6z"/>
+            </svg>
+        </a>
+    </div>
+</div>
+
+<style>
+/* Container Positioning */
+.cnb-single.cnb-fixed.cnb-bottom-right {
+    position: fixed;
+    bottom: 80px;
+    right: 20px;
+    width: 55px;
+    height: 55px;
+    z-index: 2147483647;
+    display: block;
+}
+
+/* The WhatsApp Green Circle */
+.cnb-action {
+    display: block;
+    width: 55px;
+    height: 55px;
+    background-color: rgb(0, 153, 0);
+    border-radius: 50%;
+    box-shadow: rgba(0, 0, 0, 0.4) 0px 1px 2px 0px;
+    position: relative;
+    text-decoration: none;
+}
+
+/* The Icon Style */
+.cnb-font-icon {
+    position: absolute;
+    width: 45px;
+    height: 45px;
+    color: white;
+    font-size: 32px;
+    line-height: 45px;
+    text-align: center;
+    margin: 5px;
+    font-family: sans-serif; /* Replace with "CNB Icons" if you have the font */
+    font-style: normal;
+}
+
+/* --- ANIMATIONS (The Pulse Effect) --- */
+
+@keyframes pulse_whatsapp {
+    0% { transform: scale3d(1, 1, 1); opacity: 0.4; }
+    50% { transform: scale3d(1.2, 1.2, 1.2); opacity: 0.2; }
+    100% { transform: scale3d(1, 1, 1); opacity: 0.4; }
+}
+
+@keyframes zoomIn_whatsapp {
+    0% { opacity: 0; transform: scale3d(0.3, 0.3, 0.3); }
+    50% { opacity: 1; }
+}
+
+/* Background pulse effect using pseudo-elements */
+.cnb-single.cnb-fixed.cnb-bottom-right::before {
+    content: "";
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 72px;
+    height: 72px;
+    margin-top: -36px;
+    margin-left: -36px;
+    border-radius: 100%;
+    z-index: -1;
+    background-color: rgba(0, 153, 0, 0.4);
+    animation: pulse_whatsapp 2s infinite ease-in-out;
+}
+
+/* Mobile Adjustments */
+@media (max-width: 720px) {
+    .cnb-single.cnb-fixed.cnb-bottom-right {
+        right: 8px !important;
+    }
+}
+
+</style>
+
+<script type="speculationrules">
+{"prefetch":[{"source":"document","where":{"and":[{"href_matches":"/blog/*"},{"not":{"href_matches":["/blog/wp-*.php","/blog/wp-admin/*","/blog/wp-content/uploads/*","/blog/wp-content/*","/blog/wp-content/plugins/*","/blog/wp-content/themes/docoblog_s/*","/blog/*\\?(.+)"]}},{"not":{"selector_matches":"a[rel~=\"nofollow\"]"}},{"not":{"selector_matches":".no-prefetch, .no-prefetch a"}}]},"eagerness":"conservative"}]}
+</script>
+		<div class="zalo-container right">
+			<a id="zalo-btn" href="https://zalo.me/1746845548629591262" target="_blank" rel="noopener noreferrer nofollow">
+								<div class="animated_zalo infinite zoomIn_zalo cmoz-alo-circle"></div>
+				<div class="animated_zalo infinite pulse_zalo cmoz-alo-circle-fill"></div>
+				<span><img src="https://www.docosan.com/blog/wp-content/plugins/contact-me-on-zalo/assets/images/zalo-2.png" alt="Contact Me on Zalo"></span>
+							</a>
+		</div>
+		<script type="text/javascript">
+		function genesisBlocksShare( url, title, w, h ){
+			var left = ( window.innerWidth / 2 )-( w / 2 );
+			var top  = ( window.innerHeight / 2 )-( h / 2 );
+			return window.open(url, title, 'toolbar=no, location=no, directories=no, status=no, menubar=no, scrollbars=no, resizable=no, copyhistory=no, width=600, height=600, top='+top+', left='+left);
+		}
+	</script>
+	<noscript><img height="1" width="1" style="display: none;" src="https://www.facebook.com/tr?id=768879399397794&ev=PageView&noscript=1&cd%5Bpost_category%5D=B%C3%A1c+s%C4%A9+%26+Ph%C3%B2ng+kh%C3%A1m%2C+Dinh+D%C6%B0%E1%BB%A1ng&cd%5Bpage_title%5D=Top+6+b%C3%A1c+s%C4%A9+dinh+d%C6%B0%E1%BB%A1ng+t%C6%B0+v%E1%BA%A5n+online+uy+t%C3%ADn&cd%5Bpost_type%5D=post&cd%5Bpost_id%5D=104345&cd%5Bplugin%5D=PixelYourSite&cd%5Buser_role%5D=guest&cd%5Bevent_url%5D=www.docosan.com%2Fblog%2Fdoi-tac%2Fbac-si-dinh-duong-tu-van-online%2F" alt=""></noscript>
+<script id="wp-hooks-js" src="https://www.docosan.com/blog/wp-includes/js/dist/hooks.min.js?ver=7496969728ca0f95732d"></script>
+<script id="wp-i18n-js" src="https://www.docosan.com/blog/wp-includes/js/dist/i18n.min.js?ver=781d11515ad3d91786ec"></script>
+<script id="wp-i18n-js-after">
+wp.i18n.setLocaleData( { 'text direction\u0004ltr': [ 'ltr' ] } );
+//# sourceURL=wp-i18n-js-after
+</script>
+<script id="swv-js" defer="true" src="https://www.docosan.com/blog/wp-content/plugins/contact-form-7/includes/swv/js/index.js?ver=6.1.5"></script>
+<script id="contact-form-7-js-translations">
+( function( domain, translations ) {
+	var localeData = translations.locale_data[ domain ] || translations.locale_data.messages;
+	localeData[""].domain = domain;
+	wp.i18n.setLocaleData( localeData, domain );
+} )( "contact-form-7", {"translation-revision-date":"2024-08-11 13:44:17+0000","generator":"GlotPress\/4.0.3","domain":"messages","locale_data":{"messages":{"":{"domain":"messages","plural-forms":"nplurals=1; plural=0;","lang":"vi_VN"},"This contact form is placed in the wrong place.":["Bi\u1ec3u m\u1eabu li\u00ean h\u1ec7 n\u00e0y \u0111\u01b0\u1ee3c \u0111\u1eb7t sai v\u1ecb tr\u00ed."],"Error:":["L\u1ed7i:"]}},"comment":{"reference":"includes\/js\/index.js"}} );
+//# sourceURL=contact-form-7-js-translations
+</script>
+<script id="contact-form-7-js-before">
+var wpcf7 = {
+    "api": {
+        "root": "https:\/\/www.docosan.com\/blog\/wp-json\/",
+        "namespace": "contact-form-7\/v1"
+    }
+};
+//# sourceURL=contact-form-7-js-before
+</script>
+<script id="contact-form-7-js" defer="true" src="https://www.docosan.com/blog/wp-content/plugins/contact-form-7/includes/js/index.js?ver=6.1.5"></script>
+<script id="wpascript-js" src="https://www.docosan.com/blog/wp-content/plugins/honeypot/includes/js/wpa.js?ver=2.3.04"></script>
+<script id="wpascript-js-after">
+wpa_field_info = {"wpa_field_name":"ozaqvm6266","wpa_field_value":184377,"wpa_add_test":"no"}
+//# sourceURL=wpascript-js-after
+</script>
+<script id="toc-front-js" defer="true" defer="true" src="https://www.docosan.com/blog/wp-content/plugins/table-of-contents-plus/front.min.js?ver=2411.1"></script>
+<script id="tptn_tracker-js-extra">
+var ajax_tptn_tracker = {"ajax_url":"https://www.docosan.com/blog/","top_ten_id":"104345","top_ten_blog_id":"1","activate_counter":"11","top_ten_debug":"0","tptn_rnd":"1619453063"};
+//# sourceURL=tptn_tracker-js-extra
+</script>
+<script id="tptn_tracker-js" defer="true" src="https://www.docosan.com/blog/wp-content/plugins/top-10/includes/js/top-10-tracker.min.js?ver=4.2.3"></script>
+<script id="genesis-blocks-dismiss-js-js" defer="true" src="https://www.docosan.com/blog/wp-content/plugins/genesis-blocks/dist/assets/js/dismiss.js?ver=1777957100"></script>
+<script id="docosan-blog-navigation-js" defer="true" src="https://www.docosan.com/blog/wp-content/themes/docoblog_s/js/navigation.js?ver=1.0.0"></script>
+<script async data-wp-strategy="async" fetchpriority="low" id="comment-reply-js" src="https://www.docosan.com/blog/wp-includes/js/comment-reply.min.js?ver=7.0"></script>
+<script id="zalosdk-js" defer="true" async="true" src="https://www.docosan.com/blog/wp-content/themes/docoblog_s/assets/js/zalo-script.js"></script>
+<script id="docosan-blog-custom-script-js" defer="true" src="https://www.docosan.com/blog/wp-content/themes/docoblog_s/assets/js/custom-script.js?ver=1.0.0"></script>
+<script id="jquery-bind-first-js" defer src="https://www.docosan.com/blog/wp-content/plugins/pixelyoursite/dist/scripts/jquery.bind-first-0.2.3.min.js?ver=0.2.3"></script>
+<script id="js-cookie-pys-js" defer src="https://www.docosan.com/blog/wp-content/plugins/pixelyoursite/dist/scripts/js.cookie-2.1.3.min.js?ver=2.1.3"></script>
+<script id="js-tld-js" defer src="https://www.docosan.com/blog/wp-content/plugins/pixelyoursite/dist/scripts/tld.min.js?ver=2.3.1"></script>
+<script id="pys-js-extra">
+var pysOptions = {"staticEvents":{"facebook":{"init_event":[{"delay":0,"type":"static","ajaxFire":false,"name":"PageView","pixelIds":["768879399397794"],"eventID":"b5ae2b86-a248-438b-9144-12e2d19ce76d","params":{"post_category":"B\u00e1c s\u0129 & Ph\u00f2ng kh\u00e1m, Dinh D\u01b0\u1ee1ng","page_title":"Top 6 b\u00e1c s\u0129 dinh d\u01b0\u1ee1ng t\u01b0 v\u1ea5n online uy t\u00edn","post_type":"post","post_id":104345,"plugin":"PixelYourSite","user_role":"guest","event_url":"www.docosan.com/blog/doi-tac/bac-si-dinh-duong-tu-van-online/"},"e_id":"init_event","ids":[],"hasTimeWindow":false,"timeWindow":0,"woo_order":"","edd_order":""}]}},"dynamicEvents":[],"triggerEvents":[],"triggerEventTypes":[],"facebook":{"pixelIds":["768879399397794"],"advancedMatching":{"external_id":"efcaecbfddedefbbbdbfe"},"advancedMatchingEnabled":true,"removeMetadata":false,"wooVariableAsSimple":false,"serverApiEnabled":true,"wooCRSendFromServer":false,"send_external_id":null,"enabled_medical":false,"do_not_track_medical_param":["event_url","post_title","page_title","landing_page","content_name","categories","category_name","tags"],"meta_ldu":false},"debug":"","siteUrl":"https://www.docosan.com/blog","ajaxUrl":"https://www.docosan.com/blog/wp-admin/admin-ajax.php","ajax_event":"8a8b3a39de","enable_remove_download_url_param":"1","cookie_duration":"7","last_visit_duration":"60","enable_success_send_form":"","ajaxForServerEvent":"1","ajaxForServerStaticEvent":"1","useSendBeacon":"1","send_external_id":"1","external_id_expire":"180","track_cookie_for_subdomains":"1","google_consent_mode":"1","gdpr":{"ajax_enabled":false,"all_disabled_by_api":false,"facebook_disabled_by_api":false,"analytics_disabled_by_api":false,"google_ads_disabled_by_api":false,"pinterest_disabled_by_api":false,"bing_disabled_by_api":false,"reddit_disabled_by_api":false,"externalID_disabled_by_api":false,"facebook_prior_consent_enabled":true,"analytics_prior_consent_enabled":true,"google_ads_prior_consent_enabled":null,"pinterest_prior_consent_enabled":true,"bing_prior_consent_enabled":true,"cookiebot_integration_enabled":false,"cookiebot_facebook_consent_category":"marketing","cookiebot_analytics_consent_category":"statistics","cookiebot_tiktok_consent_category":"marketing","cookiebot_google_ads_consent_category":"marketing","cookiebot_pinterest_consent_category":"marketing","cookiebot_bing_consent_category":"marketing","consent_magic_integration_enabled":false,"real_cookie_banner_integration_enabled":false,"cookie_notice_integration_enabled":false,"cookie_law_info_integration_enabled":false,"analytics_storage":{"enabled":true,"value":"granted","filter":false},"ad_storage":{"enabled":true,"value":"granted","filter":false},"ad_user_data":{"enabled":true,"value":"granted","filter":false},"ad_personalization":{"enabled":true,"value":"granted","filter":false}},"cookie":{"disabled_all_cookie":false,"disabled_start_session_cookie":false,"disabled_advanced_form_data_cookie":false,"disabled_landing_page_cookie":false,"disabled_first_visit_cookie":false,"disabled_trafficsource_cookie":false,"disabled_utmTerms_cookie":false,"disabled_utmId_cookie":false},"tracking_analytics":{"TrafficLanding":"http://undefined","TrafficUtms":[],"TrafficUtmsId":[]},"GATags":{"ga_datalayer_type":"default","ga_datalayer_name":"dataLayerPYS"},"woo":{"enabled":false},"edd":{"enabled":false},"cache_bypass":"1782786003"};
+//# sourceURL=pys-js-extra
+</script>
+<script id="pys-js" defer src="https://www.docosan.com/blog/wp-content/plugins/pixelyoursite/dist/scripts/public.js?ver=11.2.0.4"></script>
+
+
+<script defer src="https://static.cloudflareinsights.com/beacon.min.js/v4513226cdae34746b4dedf0b4dfa099e1781791509496" integrity="sha512-ZE9pZaUXND66v380QUtch/5sE9tPFh2zg45pR2PB0CVkCtOREv2AJKkSidISWkysEuQ0EH8faUU5du78bx87UQ==" data-cf-beacon='{"version":"2024.11.0","token":"825a62358fb443118ca31cb8f59a45b3","server_timing":{"name":{"cfCacheStatus":true,"cfEdge":true,"cfExtPri":true,"cfL4":true,"cfOrigin":true,"cfSpeedBrain":true},"location_startswith":null}}' crossorigin="anonymous"></script>
+<script>(function(){function c(){var b=a.contentDocument||a.contentWindow.document;if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'a139b086ef7dfda3',t:'MTc4Mjc4NjAwMw=='};var a=document.createElement('script');a.src='/cdn-cgi/challenge-platform/scripts/jsd/main.js';document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body>
+</html>
